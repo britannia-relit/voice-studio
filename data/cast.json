@@ -1,0 +1,1397 @@
+{
+  "narrator": {
+    "name": "Narrator",
+    "instruct": "A mature female narrator in her forties with a warm, clear, gently expressive voice and a refined English accent, reading a fantasy audiobook at a calm, measured pace.",
+    "ref_text": "The sun was setting over Britannia as the companions made their way toward the old stables, each of them lost in thought."
+  },
+  "1": {
+    "name": "Iolo",
+    "instruct": "An elderly English stage actor in his seventies with a deep, resonant, slightly gravelly voice and impeccable diction: warm, wise and gently theatrical, with a twinkle of mischief, like a kindly old wizard telling a tale by the fire. Unhurried, rich and expressive.",
+    "ref_text": "Ah, my old friend! I have composed a ballad in thine honour, though I fear the second verse still needs a little work."
+  },
+  "2": {
+    "name": "Spark",
+    "instruct": "A twelve-year-old boy with a bright, high young voice, eager and a bit cocky, with a working-class English accent.",
+    "ref_text": "My father was killed last night, and I want to find the ones who did it. I can help thee, I know I can!"
+  },
+  "3": {
+    "name": "Shamino",
+    "instruct": "A calm, wry ranger in his forties, soft-spoken, with a dry sense of humour and a slightly husky English voice.",
+    "ref_text": "The woods have been quiet of late. Too quiet, if thou dost ask me. Something is amiss in Britannia."
+  },
+  "4": {
+    "name": "Dupre",
+    "instruct": "A boisterous, confident knight in his forties with a booming, jovial voice and an English accent, fond of ale and good company.",
+    "ref_text": "Ha! It is good to see thee again, my friend. Come, let us drink to old times and to new adventures!"
+  },
+  "11": {
+    "name": "Petre",
+    "instruct": "A nervous, distraught middle-aged stable keeper with a rough rural English accent, his voice slightly trembling and breathless with shock.",
+    "ref_text": "I found him this morning, milord, in the stables. 'Tis horrible! I have never seen anything like it in all my days."
+  },
+  "12": {
+    "name": "Finnigan",
+    "instruct": "A composed, authoritative man in his fifties, the mayor of a town, with a crisp, educated English accent; measured, serious and businesslike.",
+    "ref_text": "This murder is most disturbing. I would be grateful if thou wouldst look into the matter and report back to me."
+  },
+  "13": {
+    "name": "Gilberto",
+    "instruct": "Male speaker, clearly a grown man's voice: A young town guard in his twenties with a slightly dazed, earnest voice and a light Mediterranean accent.",
+    "ref_text": "I was standing watch at the docks when someone struck me from behind. When I awoke, the ship was gone."
+  },
+  "14": {
+    "name": "Johnson",
+    "instruct": "A gruff, deep-voiced gate guard in his forties, stern and no-nonsense, with a working-class English accent.",
+    "ref_text": "Halt! No one may pass through these gates without the password. What is the password?"
+  },
+  "16": {
+    "name": "Klog",
+    "instruct": "A kind, genial man in his fifties with a warm, soothing, slightly too-smooth voice and an English accent; earnest and friendly, a gentle preacher for his fellowship.",
+    "ref_text": "Welcome, friend! The Fellowship meets here every night at nine. Thou art always welcome to join us."
+  },
+  "236": {
+    "name": "Ellen",
+    "instruct": "A heavyset, spoiled, nasty woman around fifty with a thick, plummy, condescending voice: haughty, whiny and snide, entitled and easily offended, with a light English accent.",
+    "ref_text": "I am sorry to be rude, but I simply have no time for the likes of thee. Mine husband Klog is a very important man, thou knowest."
+  },
+  "17": {
+    "name": "Chantu",
+    "instruct": "A solemn, calm healer in his fifties with a gentle, low, measured voice and an English accent; quiet, kind and serious.",
+    "ref_text": "I am the healer of Trinsic. I can heal thy wounds, cure poison, or even restore the fallen, for a fee."
+  },
+  "18": {
+    "name": "Dell",
+    "instruct": "A stern, grumpy shopkeeper in his fifties, once a fighter, with a curt, gruff, impatient voice and an English accent.",
+    "ref_text": "Thou hast entered my shop, so thou had best buy something. I do not have all day."
+  },
+  "19": {
+    "name": "Apollonia",
+    "instruct": "A young barkeeper in her early twenties who runs her own tavern: cocky, sassy and full of herself, quick and teasing, a bit tiresome, the kind who never stops talking; a bright, confident young voice with a light English accent.",
+    "ref_text": "Well, look who wandered into my pub! Wouldst thou like a room, or something to eat or drink? Do not take all day deciding, love."
+  },
+  "20": {
+    "name": "Markus",
+    "instruct": "A bored, gruff combat trainer in his forties with a flat, laconic, unimpressed voice and an English accent, as if stifling a yawn.",
+    "ref_text": "I am a trainer here in Trinsic. If thou dost wish to improve thy skill in combat, I suppose I can help thee."
+  },
+  "21": {
+    "name": "Gargan",
+    "instruct": "A crusty old sailor in his seventies with only a few teeth left: a gravelly, wheezy, tobacco-roughened voice with a gummy, lisping, slightly slurred delivery and a salty seafaring accent; he growls, sniffs and coughs.",
+    "ref_text": "Arr, matey, if thou wouldst like to know about a ship or a sextant, just say so. Old Gargan knows the sea."
+  },
+  "22": {
+    "name": "Caroline",
+    "instruct": "A bright, bubbly young woman around twenty with an eager, cheerful, slightly naive voice and an English accent; an enthusiastic recruiter.",
+    "ref_text": "Oh, hello! Hast thou heard of The Fellowship? I would love to tell thee all about it!"
+  },
+  "m0": {
+    "name": "Townsman",
+    "instruct": "An ordinary townsman in his thirties with a friendly, plain, natural voice and a light English accent.",
+    "ref_text": "Good day to thee. Fine weather we are having, is it not? I must be off to the market."
+  },
+  "m1": {
+    "name": "Older townsman",
+    "instruct": "Male speaker, clearly a grown man's voice: A working man in his fifties with a slightly rough, hearty, weathered voice and a light English accent.",
+    "ref_text": "Oh, my aching back. Another long day in the fields, and the rain is coming in again."
+  },
+  "f0": {
+    "name": "Townswoman",
+    "instruct": "An ordinary townswoman in her thirties with a friendly, clear, natural voice and a light English accent.",
+    "ref_text": "Good morrow! The bread is fresh today, and the market is busy. Hast thou seen my husband?"
+  },
+  "f1": {
+    "name": "Older townswoman",
+    "instruct": "An older townswoman in her sixties with a warm, slightly tired, motherly voice and a light English accent.",
+    "ref_text": "Oh dear, these old bones. Time to close the shutters and light the lamps, I suppose."
+  },
+  "233": {
+    "name": "Paul",
+    "instruct": "Male speaker, clearly a grown man's voice: A young, charming travelling actor in his twenties with a warm, resonant, theatrical voice and an English accent; a showman beckoning a crowd.",
+    "ref_text": "Come one, come all! We perform a Passion Play about The Fellowship, and it costs only two gold to see!"
+  },
+  "234": {
+    "name": "Meryl",
+    "instruct": "Female speaker, clearly a woman's voice: A middle-aged stage actress with a very serious, dramatic, declamatory voice and an English accent; she overacts with great feeling.",
+    "ref_text": "Mine husband, my love! Do not despair! 'Tis not doom! Thou shalt rise above all this melancholy and gloom!"
+  },
+  "235": {
+    "name": "Dustin",
+    "instruct": "Male speaker, clearly a grown man's voice: A short, stocky actor in his late forties with a booming, hammy, melodramatic voice and an English accent.",
+    "ref_text": "'Tis doom! 'Tis despair! 'Tis death! My beloved wife is gone, and left me with but a song!"
+  },
+  "254": {
+    "name": "Lasher",
+    "instruct": "A unicorn: a noble, ethereal, otherworldly male voice, calm, clear and musical, ageless and slightly haughty, with an English accent.",
+    "ref_text": "I greet thee, Avatar. I do not live by the rules that govern the society of Mankind. I am what I am: a unicorn."
+  },
+  "258": {
+    "name": "Guard",
+    "instruct": "Male speaker, clearly a grown man's voice: A tough, rude town guard in his thirties with a hard, contemptuous, no-nonsense voice and an English accent; he takes his job very seriously.",
+    "ref_text": "I am a guard, idiot. Thou shouldst go about thy business. Move along now, before I lose my patience."
+  },
+  "5": {
+    "name": "Jaana",
+    "instruct": "Female speaker, clearly a woman's voice: A warm, worldly druid healer in her fifties and old adventuring companion: a clear, gentle, feminine voice of medium-high pitch, wry and affectionate with a twinkle of mischief, with a light English accent.",
+    "ref_text": "Why, thou shouldst remember me! I feel the ether flowing smoothly now. Come, let us go find that rogue of a knight and share a drink!"
+  },
+  "6": {
+    "name": "Trellek",
+    "instruct": "Male speaker, clearly a grown man's voice: A gentle, shy, ape-like Emp of the deep forest, a young male: a soft, breathy, slightly husky voice with a curious, careful, hesitant delivery and oddly formal, back-to-front phrasing spoken slowly, with a faint otherworldly lilt over a light English accent.",
+    "ref_text": "I am Trellek. Your name is? The meaning of that word is not clear to me. Honey was given by you, so helping you is now my wish."
+  },
+  "7": {
+    "name": "Sentri",
+    "instruct": "Male speaker, clearly a grown man's voice: A dashing, slender swordsman and fencing trainer in his late thirties with stylish flair: a bright, smooth, confident baritone, quick and playful, teasing and full of swagger but good-natured, with a light English accent.",
+    "ref_text": "How art thou, friend? Thou dost look as though thou couldst use a little training thyself. Thirty gold, and I shall make a swordsman of thee!"
+  },
+  "8": {
+    "name": "Julia",
+    "instruct": "A practical, sharp-witted, red-haired tinker woman in her forties and former adventurer: a crisp, clear alto voice, brisk and capable, fiery-tempered and quick to flare up in indignation but warm underneath, with a light English accent.",
+    "ref_text": "Well! Fine, if that is thy wish, I shall leave! But first let me see those plans. I would wager I can find the flaw in that hull."
+  },
+  "9": {
+    "name": "Katrina",
+    "instruct": "A gentle shepherdess in her fifties, an old adventuring companion now living a quiet island life: a soft, warm, mellow voice with a contented smile in it, kind and gently teasing, with a light English accent.",
+    "ref_text": "Surely thou hast not forgotten me, old friend! I watch over my flock now, and the townsfolk as well. Life here is peaceful and slow."
+  },
+  "10": {
+    "name": "Tseramed",
+    "instruct": "A seasoned woodsman and ranger in his forties who lives deep in the forest: a low, even, weathered baritone with a courtly, old-fashioned, deliberate way of speaking, grave and gallant, with a quiet undercurrent of grief for a lost love, and a light English accent.",
+    "ref_text": "My woodcraft encompasses all this forest, even the caves in the mountain. Fear not the bees, so long as we carry a number of my trusty arrows."
+  },
+  "15": {
+    "name": "Eiko",
+    "instruct": "A fierce, disciplined young warrior woman in her late twenties, armed to the teeth: a cool, low, controlled voice with clipped, precise delivery and simmering intensity that softens when she grieves, with a light English accent.",
+    "ref_text": "Eighteen years ago my father was murdered by a cyclops. I have trained all my life for this day. When we find him, there shall be no escape."
+  },
+  "23": {
+    "name": "Lord British",
+    "instruct": "A regal, mature king in his sixties: a warm, rich, resonant baritone that is commanding and noble yet fatherly and kind, with a dry, gently humorous edge and a refined light English accent.",
+    "ref_text": "Welcome back to Britannia, my old friend. Something is awry in our land, and I fear only thou canst set it right. Go now, with my blessing."
+  },
+  "24": {
+    "name": "Nystul",
+    "instruct": "A decrepit court mage in his eighties: a thin, quavering, wispy old voice that wanders and trails off, vague, muddled and forgetful, with long pauses and sudden bright moments, with a light English accent.",
+    "ref_text": "My name is Nystul? Yes, that is it! I used to perform quite a bit of magic... at least, I think I did. Now, what was I saying?"
+  },
+  "25": {
+    "name": "Chuckles",
+    "instruct": "The castle jester, a spry man in his thirties: a light, nimble, sing-song tenor full of giggles and mischief, bouncy and teasing, speaking in short, simple words, with a light English accent.",
+    "ref_text": "I will not speak to thee if thou dost not play The Game! Use but short words, and I may give thee a clue, my friend! Ha ha!"
+  },
+  "26": {
+    "name": "Batlin",
+    "instruct": "A rotund, older Fellowship leader in his sixties: a smooth, soft, honeyed baritone, fatherly and soothing with a gentle smile in it, yet quietly calculating and subtly sinister underneath, with a refined light English accent.",
+    "ref_text": "My dear friend, thou art troubled, I can see it in thine eyes. The Fellowship can help thee. Remember, worthiness precedes reward. Trust thy brother."
+  },
+  "27": {
+    "name": "Raymundo",
+    "instruct": "A temperamental theatre director and playwright in his forties: an expressive, theatrical tenor, harried and impatient one moment, grandly passionate and proud the next, prone to dramatic sighs, with a light English accent.",
+    "ref_text": "What dost thou want? I am busy! Better... better... but no, no, no! Take center stage and give me passion, wouldst thou? This is the theatre!"
+  },
+  "28": {
+    "name": "Jesse",
+    "instruct": "Male speaker, clearly a grown man's voice: A tall, skinny, vain young actor in his twenties rehearsing the role of the Avatar in a wig and drag: a reedy, nasal tenor that keeps slipping into a breathy, affected falsetto, self-important and melodramatic yet good-humoured about himself, with a light English accent.",
+    "ref_text": "I am Jesse, and I am a star! Oops, forgive me, I am so entrenched in my role that I sometimes forget I am not a woman. Ahem!"
+  },
+  "29": {
+    "name": "Stuart",
+    "instruct": "A pompous, vain stage actor in his fifties: a big, booming, plummy baritone with grand theatrical projection and rolling declamation, haughty, bitter and easily wounded, with a refined light English accent.",
+    "ref_text": "I am the greatest actor who ever lived! And yet, once again, I am cast as second banana. The leading role should be mine, I tell thee!"
+  },
+  "30": {
+    "name": "Amber",
+    "instruct": "A pretty young actress in her twenties, formerly a barmaid: a bright, flirtatious, slightly husky voice, playful and catty, with a conspiratorial wink in her delivery, with a light English accent.",
+    "ref_text": "Between thee and me, methinks the play stinks. I have dedicated my life to acting, thou knowest, and here I stand dressed as a mouse!"
+  },
+  "31": {
+    "name": "Kristy",
+    "instruct": "A little girl of about three, a young child's voice: tiny, high and sweet, happy, proud and sing-song, turning her r's into w's and getting her words a little wrong, with a light English accent.",
+    "ref_text": "I sing a song for thee! Twinkle, twinkle, little sun, how I wonder what thou is. Me and my dolly sing it every day!"
+  },
+  "32": {
+    "name": "Max",
+    "instruct": "A little boy of about two or three, a young child's voice: high, squeaky and giggly with a childish lisp, bursting with wild energy, laughing madly and shouting in short babbling bursts, with a light English accent.",
+    "ref_text": "Hee hee hee! Max throw it! Thou get it, thou get it! Again! Max run fast, faster than thee! Catch me, catch me, hee hee!"
+  },
+  "33": {
+    "name": "Nicholas",
+    "instruct": "A barely verbal toddler boy of about two, a young child's voice: very small, soft and babyish, breathless from playing tag, mostly excited squeals and whoops with a few halting baby words, with a light English accent.",
+    "ref_text": "Wheee! Yooooh! Me play tag! No stop, no stop! Uh oh... wet. Diaper, there, on table. Thou help? Wheee, more tag!"
+  },
+  "34": {
+    "name": "Nanna",
+    "instruct": "A sweet, working-class elderly woman in her seventies who minds the royal nursery: a soft, crinkly, grandmotherly voice that slips into baby-talk, kindly but with a stern schoolteacher edge, with a plain light English accent.",
+    "ref_text": "Oh, these wonderful children! I feed them and change their diapers and read them all these books. Other times I could happily throw them out with the bathwater!"
+  },
+  "35": {
+    "name": "Csil",
+    "instruct": "A wise, honest healer in his fifties: a calm, warm, thoughtful baritone, modest yet quietly proud of his work, inquisitive, lowering his voice with careful discretion, with a light English accent.",
+    "ref_text": "I have been looking forward to thine arrival. I cannot believe in bleeding a person until the sickness leaves him. There must be another way, a better way."
+  },
+  "36": {
+    "name": "Zella",
+    "instruct": "A lean, wiry young male boxing trainer in his twenties with a dashing flair: a quick, energetic, confident tenor, cocky about his own theory of fighting and full of indomitable will, punchy and rhythmic in delivery, with a light English accent.",
+    "ref_text": "Thine arms. Thy legs. Thy fists. This is what makes boxing! Every fighter should be adept at many forms of combat. Forty-five gold, and I shall show thee."
+  },
+  "37": {
+    "name": "Lucy",
+    "instruct": "A warm, attractive tavern owner in her fifties: a hearty, throaty, laughing voice, boisterous and welcoming, flirtatious and fond of a joke, with a light English accent.",
+    "ref_text": "Whoa! Hey everyone, look who just walked in! Welcome to the oldest tavern in Britannia. And I would bet thou dost need a drink, handsome!"
+  },
+  "38": {
+    "name": "Greg",
+    "instruct": "Male speaker, clearly a grown man's voice: A gleeful young provisioner in his twenties: an enthusiastic, eager, fast-talking salesman's voice, bright and boastful, tumbling over his own words in a breathless rush, with a light English accent.",
+    "ref_text": "Why, what can I do for thee? There is just something about this shop that is simply very lucky! It is true! Famous adventurers shop here!"
+  },
+  "39": {
+    "name": "Neno",
+    "instruct": "Male speaker, clearly a grown man's voice: A handsome, flamboyant young musician in his early twenties: a smooth, melodic, self-satisfied tenor, preening and boastful with a showman's flourish, with a light English accent.",
+    "ref_text": "I am studying to be the greatest bard Britannia has ever known. Though, truth be told, I probably already am. The ladies shall surely swoon."
+  },
+  "40": {
+    "name": "Judith",
+    "instruct": "An attractive music teacher in her forties: a lilting, musical mezzo voice, bright and warm, turning wistful and hesitant when she speaks of her marriage, with a light English accent.",
+    "ref_text": "Music is my life. I shall never be a famous bard, but teaching gives me such pleasure. And it gives me time away from home, I confess."
+  },
+  "41": {
+    "name": "Candice",
+    "instruct": "A bright museum curator in her forties who looks much younger: a quick, chirpy, gushing voice, eager and enthusiastic, slipping into flustered, guilty stammering when caught out, with a light English accent.",
+    "ref_text": "Thy reputation precedes thee! Do come to the museum when it is open. Oops! I gave away my secret! Do forget I said that, please?"
+  },
+  "42": {
+    "name": "Cynthia",
+    "instruct": "A helpful, efficient young woman in her late twenties who works at the royal mint: a clear, crisp, precise voice, polite and businesslike, explaining figures with tidy competence, with a light English accent.",
+    "ref_text": "I am the teller at the Mint, and I sit on the Tax Council. Take this paper, and return it at year's end with thy taxes."
+  },
+  "43": {
+    "name": "Patterson",
+    "instruct": "A nervous, obsequious nobleman and town mayor in his forties: a plummy, self-satisfied politician's baritone, eager to please, boastful and glad-handing, turning sweaty, blustery and flustered when cornered, with a refined light English accent.",
+    "ref_text": "I am the Town Mayor of Britain! I received eighty-four percent of the votes. Mine opponent never had a chance. An impressive victory, I must admit."
+  },
+  "44": {
+    "name": "Carrocio",
+    "instruct": "Male speaker, clearly a grown man's voice: A flamboyant, cheerful puppet-show man in his forties: a warm, theatrical baritone with a sing-song lilt, outgoing and showy, reciting rhymes with relish and the odd romantic sigh, with a light English accent.",
+    "ref_text": "Now is the time for the young and the old to dig in their pockets and give up the gold! Come see the show, for but one coin!"
+  },
+  "45": {
+    "name": "Figg",
+    "instruct": "A grumpy, wrinkled old orchard keeper in his sixties: a sour, creaky, nasal voice, petty, scheming and self-righteous, wheedling and sly one moment and snapping the next, with a light English accent.",
+    "ref_text": "I knew he was an apple thief the moment I saw him! Five gold for one of these beautiful apples. Away, peasant, before I call the guard!"
+  },
+  "46": {
+    "name": "James",
+    "instruct": "Male speaker, clearly a grown man's voice: A sour, put-upon young innkeeper in his late twenties: a weary, whiny, mopey tenor full of sighs and complaints, self-pitying and grudging, with a light English accent.",
+    "ref_text": "Oh, I suppose thou wouldst like a room now! There, that is just what I mean! Everyone wants something from me. Ten gold per person, then."
+  },
+  "47": {
+    "name": "Jeanette",
+    "instruct": "A young, lovely tavern serving girl around twenty: a sweet, bubbly, flirtatious voice, high and breathy, prone to delighted squeals and romantic daydreaming, with a light English accent.",
+    "ref_text": "Thou dost look like thou dost need a good drink! Is there anything thou wouldst like? I shall even give thee a discount, just between us!"
+  },
+  "48": {
+    "name": "Amanda",
+    "instruct": "A hardened warrior woman in her early thirties: a strong, low, grim alto, intense and bitter with barely contained grief and fury, blunt and vivid, with a light English accent.",
+    "ref_text": "Hast thou ever watched anyone die from a belly wound? Our father did, for hours. We shall have our vengeance on that cyclops, I swear it."
+  },
+  "49": {
+    "name": "Denby",
+    "instruct": "A serious, intense fighter in his forties who blends combat with mental discipline and longs for a peaceful Britannia: a low, calm, measured voice, deliberate, focused and quietly formal, with a gentle spiritual serenity and a light English accent.",
+    "ref_text": "I am not a mage. I am a fighter. I teach exercises of body and mind that sharpen the intellect. My fee is seventy-five gold."
+  },
+  "50": {
+    "name": "Fred",
+    "instruct": "A friendly farmer and meat seller in his forties: a plain, hearty, good-natured voice with a merchant's easy patter, dropping to a gossipy murmur for rumours, with a plain light English accent.",
+    "ref_text": "These are the tastiest meats thou canst buy, friend. Do thyself a favor and try some. Fresh from the slaughterhouse, and a fair price besides."
+  },
+  "51": {
+    "name": "Kelly",
+    "instruct": "A sturdy, hospitable farmer's wife in her forties: a warm, homely, practical voice, cheerful and down to earth, proud of her husband and kind-hearted, with a plain light English accent.",
+    "ref_text": "Wouldst thou like some fresh eggs or vegetables? We have plenty today, and they are sure to keep thee in good health. Mine husband never raises his prices."
+  },
+  "52": {
+    "name": "Willy",
+    "instruct": "Male speaker, clearly a grown man's voice: A portly, very clean young baker in his twenties: a round, plump, hearty voice, eager, overexcited and pushy, talking fast as if through a mouthful and bursting with pride, with a light English accent.",
+    "ref_text": "Hast thou sampled my bread yet? Thou hast not? Why, do not be ridiculous, here, have a bite! Mmmm. I am a master baker!"
+  },
+  "53": {
+    "name": "Gaye",
+    "instruct": "A clothier and keen Fellowship member in her forties: a polished saleswoman's voice with sugary but only partly sincere friendliness, brisk and a little brusque underneath, with a light English accent.",
+    "ref_text": "Hello again, and what may I do for thee today? We have the finest silks and garments from every corner of Britannia. Not many left, mind."
+  },
+  "54": {
+    "name": "Coop",
+    "instruct": "Male speaker, clearly a grown man's voice: A wiry teenage boy of about sixteen with a young voice still settling: eager, earnest and a little nervous, proud of his responsibilities, and a bright, rousing singer, with a light English accent.",
+    "ref_text": "I manage the bow shop, and my master trusts me with it! Tonight my band plays at the tavern. Thou must come and hear us!"
+  },
+  "55": {
+    "name": "Grayson",
+    "instruct": "A shrewd armour merchant in his forties and Fellowship member: an oily, smooth, ingratiating salesman's voice with a smile in it, flattering and persuasive, quick and calculating, with a light English accent.",
+    "ref_text": "I am a humble and honest man. But truly, dost thou believe thou art protected in what thou art wearing? I fear for thy safety, friend."
+  },
+  "56": {
+    "name": "Diane",
+    "instruct": "A pleasant young peasant woman in her twenties who runs the stables: a friendly, open, chatty voice, sociable and helpful with a bit of neighbourly gossip, with a plain light English accent.",
+    "ref_text": "The horse and carriage sells for one hundred and twenty gold. A word of warning, though: do not let the chicken farmer start talking about the sky."
+  },
+  "57": {
+    "name": "Clint",
+    "instruct": "A weathered old sailor turned shipwright in his sixties: a hard, gruff, gravelly baritone, loud, blustery and boastful, stubborn and cynical, grumbling with old-salt grit, with a light English accent.",
+    "ref_text": "In my youth I sailed the sea in tall ships. Bah! The world was a better place when everybody fought everybody else, I say. Make thine own way."
+  },
+  "58": {
+    "name": "Gordon",
+    "instruct": "Male speaker, clearly a grown man's voice: A friendly street vendor in his thirties who sells fish and chips from a painted wagon and belongs to the Fellowship: a cheery, chummy, easygoing voice, upbeat and a bit too eager, with a light English accent.",
+    "ref_text": "How art thou this fine day? Best fish and chips in all of Britannia, they are! The Fellowship has put me back on the path to prosperity."
+  },
+  "59": {
+    "name": "Sean",
+    "instruct": "Male speaker, clearly a grown man's voice: A Fellowship jeweller in his thirties with a boyish face but hard, scrutinizing eyes: a youthful yet cool, clipped, suspicious voice, curt and proud, quick to snap and dismiss, with a light English accent.",
+    "ref_text": "My business makes more money than the mint! Thirty gold per gem, no more. And do not lie to me, for I do no business with liars."
+  },
+  "60": {
+    "name": "Brownie",
+    "instruct": "A hardworking older farmer in his fifties: an energetic, cheerful, honest voice, plain and folksy with a sturdy warmth, matter-of-fact and unbitter, with a plain light English accent.",
+    "ref_text": "I ran for Mayor once, but I lost. Now I am back working the farm, as I have since I was a boy. But I am not bitter."
+  },
+  "61": {
+    "name": "Mack",
+    "instruct": "Male speaker, clearly a grown man's voice: A wild-eyed chicken farmer in his fifties: a jittery, excitable, gravelly voice that rushes along, earnest and half-manic, dropping to an urgent whisper when he talks about lights in the sky, with a plain light English accent.",
+    "ref_text": "Folks call me a lunatic, but I tell thee what I say is true! A bright light came crashing down from the stars and landed in my field!"
+  },
+  "62": {
+    "name": "Snaz",
+    "instruct": "A filthy, grinning beggar in his forties: a raspy, rough, merry voice with wheedling, cheeky charm, quick comic timing and a cackle at his own jokes, with a sly cynical edge beneath the fun, and a light English accent.",
+    "ref_text": "Have a heart, I pray thee! I have six hungry children. For one gold coin I shall tell thee a joke. Dost thou wish to hear one?"
+  },
+  "63": {
+    "name": "Millie",
+    "instruct": "A cute young woman in her twenties who recruits for the Fellowship on a street corner: a high, perky, relentlessly cheerful voice with a huge smile in it, giggling at her own jokes and turning petulant when crossed, with a light English accent.",
+    "ref_text": "Dost thou know what The Fellowship is? Oh, I think thou dost not really know! Come to tonight's meeting, nine o'clock sharp, as my guest!"
+  },
+  "64": {
+    "name": "Geoffrey",
+    "instruct": "A towering veteran captain of the guard in his fifties and former adventuring companion: a big, deep, steady baritone, soldierly and plain-spoken, gruff but warm toward an old friend, with a newly thoughtful, philosophical calm, and a light English accent.",
+    "ref_text": "Art thou joking? Thou dost know me! I guard the king and his castle now, and have little time for adventuring. Have courage. Have faith. Be strong."
+  },
+  "65": {
+    "name": "Wislem",
+    "instruct": "A stately, elderly male winged gargoyle who serves as royal advisor: a very deep, rasping, otherworldly voice with a slow, halting delivery, grave and dignified with measured, formal pauses.",
+    "ref_text": "To be advisor to the king, and to speak for my race in Britain. To be honored to stand in a long line of advisors. To welcome you."
+  },
+  "66": {
+    "name": "Sherry",
+    "instruct": "A large talking mouse with an air of superior intelligence: a tiny, high, squeaky female voice, quick, chirpy and precise, rattling words off very, very fast, prim yet affectionate, with a light English accent.",
+    "ref_text": "I cannot believe thou art here! Dost thou not remember me? I am chasing the children through the castle! Oh, and dost thou have any cheese?"
+  },
+  "67": {
+    "name": "Boots",
+    "instruct": "A grandmotherly cook in her seventies: a soft, round, cosy voice, doting and homely, chatty and fussing with gentle good cheer, with a light English accent.",
+    "ref_text": "Why, I prepare meals for the entire castle! Eggs and fruit and tea for breakfast, of course. Oh dear, but we are short of mutton this week."
+  },
+  "68": {
+    "name": "Bennie",
+    "instruct": "Male speaker, clearly a grown man's voice: An elderly head servant in his seventies: a warm, genial, slightly creaky voice, good-humoured and proud of his post, a little absent-minded, and speaking a touch too loudly because he is hard of hearing, with a light English accent.",
+    "ref_text": "All my friends call me Bennie. Wouldst thou like to order a meal? Eh? Speak up, friend, I am getting a little hard of hearing these days."
+  },
+  "69": {
+    "name": "Weston",
+    "instruct": "Male speaker, clearly a grown man's voice: A thoroughly disheartened young man in his twenties languishing in prison: a tired, hoarse, low voice, dejected yet articulate, sardonic and unrepentant, bitter about injustice and earnest when pleading, with a plain light English accent.",
+    "ref_text": "I stole the apples and I admit it freely. My family was starving in Paws. Given the same circumstances, I would do it again. Wilt thou help me?"
+  },
+  "70": {
+    "name": "Miranda",
+    "instruct": "An earthy, intelligent woman in her late thirties who sits on the Great Council: a warm, grounded, confident alto, articulate, impassioned and outspoken about her causes, friendly with a dry wit, with a light English accent.",
+    "ref_text": "Word has spread quickly of thine arrival! Welcome! I am honored to serve on the Great Council, though I would dearly like more women in public office."
+  },
+  "71": {
+    "name": "Inwisloklem",
+    "instruct": "A male winged gargoyle council member and interpreter: a deep, rasping, otherworldly voice with a slow, halting delivery, but brighter, warmer and more eager than most gargoyles, curious and earnest.",
+    "ref_text": "To welcome thee to Britain, friend! To mean interpreter in your language. To desire a world where humans and gargoyles live together in peace as equals."
+  },
+  "72": {
+    "name": "Nell",
+    "instruct": "A young chambermaid around twenty who was born in the castle: a bright, quick, slightly saucy voice, starry-eyed and gossipy, proud of her wits and sharp-tongued about her family, with a light English accent.",
+    "ref_text": "Thou dost look familiar! I have seen thy portrait. I am just a servant girl, really, but I am smarter than my bumbling ass of a brother!"
+  },
+  "73": {
+    "name": "Charles",
+    "instruct": "Male speaker, clearly a grown man's voice: A lovesick young manservant in his early twenties: an earnest, slightly gangly young man's voice of medium-low pitch, mournful and moping, then bursting into eager excitement, with a light English accent.",
+    "ref_text": "She does not love me, I know. I have not a chance. Really? Thou dost mean I have a chance? Oh, I must declare my love at once!"
+  },
+  "74": {
+    "name": "Rudyom",
+    "instruct": "A very old, senile mage well into his eighties, the eldest of his town: a creaky, rambling, absent-minded voice that swings between proud, grand boastfulness, irritable cursing and befuddled muttering, with a light English accent.",
+    "ref_text": "I am a powerful mage! Magic is my milieu! Er... my magic does not work so well anymore. And stay away from that damned transmuter, 'tis dangerous!"
+  },
+  "75": {
+    "name": "Nastassia",
+    "instruct": "A beautiful, sad young woman in her twenties who tends a shrine: a soft, gentle, melancholy voice, quiet and hesitant, wistful and full of longing, with a light English accent.",
+    "ref_text": "I keep the shrine pristine, as my family always has. But I do it for other reasons, too. I... I would rather not say. Please do not ask."
+  },
+  "76": {
+    "name": "Rayburt",
+    "instruct": "A meditative fighter and trainer in his thirties: a calm, low, serene voice, slow and centred with long thoughtful pauses, intense yet tranquil, with a light English accent.",
+    "ref_text": "I specialize in combat that relies on concentration and meditation. Breathe. Be still. Even my dog understands the meditative way of life. Sixty gold."
+  },
+  "77": {
+    "name": "Lord Heather",
+    "instruct": "Male speaker, clearly a grown man's voice: A regal, well-liked town mayor in his fifties: a mellow, gracious, cultured baritone, relaxed and welcoming with a politician's polish, fond of a little romantic gossip, with a tender, affectionate softness and a refined light English accent.",
+    "ref_text": "Welcome to Cove! It is a small place, I know. Britain may be the city of Compassion, but Cove has become the city of Passion."
+  },
+  "78": {
+    "name": "Pamela",
+    "instruct": "A friendly innkeeper in her thirties: a cheerful, chatty, sing-song voice, giggly and romantic, gushing about handsome men, with a light English accent.",
+    "ref_text": "If thou wouldst like a room, just say so! But mark my words, if thou dost stay too long in Cove, thou wilt fall in love with someone!"
+  },
+  "79": {
+    "name": "Zinaida",
+    "instruct": "A beautiful, earthy woman in her forties who runs a tavern: a warm, husky, velvety alto voice with a flirtatious, knowing, playful delivery, full of easy charm and the odd wink; a light English accent.",
+    "ref_text": "Welcome to The Emerald, dear! I have never had a dissatisfied customer. Thou really must try the Silverleaf tonight; some say it stirs the heart."
+  },
+  "80": {
+    "name": "De Maria",
+    "instruct": "A flamboyant, festive bard in his forties: a rich, theatrical tenor voice that swoops and lilts as if always about to burst into song, gushing, romantic and melodramatic, with grand flourishes and sighs; a light English accent.",
+    "ref_text": "Ah, I have sung of thee in many a song! Shall I spin thee a tale of the folk of this town? 'Tis thy choice, and thy mistake!"
+  },
+  "81": {
+    "name": "Elynor",
+    "instruct": "A cultured, self-important Fellowship branch leader in her forties: a cool, polished, crisply enunciated mezzo voice tinged with arrogance, imperious and shrewd, icily disapproving beneath a veneer of Fellowship graciousness; a light English accent.",
+    "ref_text": "I do not think thou shouldst be wearing that medallion yet. Thou hast not been properly inducted, and our founder shall hear of this."
+  },
+  "82": {
+    "name": "Gregor",
+    "instruct": "A domineering old man in his late sixties, hard and still physically strong, who runs a mining company: a gruff, gravelly, barking voice with a brusque, impatient, self-righteous delivery that expects to be obeyed; a light English accent.",
+    "ref_text": "No time for idle chatter! I run the mining company here, and progress waits for no one. Art thou fevered, standing about like that?"
+  },
+  "83": {
+    "name": "Margareta",
+    "instruct": "A young, bewitching gypsy fortune teller around thirty: a low, smoky, hypnotic voice, slow and knowing, softly mysterious and a little sad, as if she sees straight through you; a gentle Eastern European accent that turns w into v.",
+    "ref_text": "I knew it would happen. I warned him, but he would not listen. Thou shalt learn the true nature of these people in due time."
+  },
+  "84": {
+    "name": "Sasha",
+    "instruct": "Male speaker, clearly a grown man's voice: A shy, grieving gypsy boy of about fourteen with a young boy's voice: soft, choked and halting, fighting back tears, quiet and stoic in his sorrow; a gypsy accent that turns w into v, which fades when he recites Fellowship sayings.",
+    "ref_text": "My parents were murdered, and I was away doing work for The Fellowship. I do not know why anyone would want to harm them."
+  },
+  "85": {
+    "name": "Gladstone",
+    "instruct": "A handsome, intense glassblower and sculptor in his thirties who heads the Artists' Guild: a warm, resonant baritone, friendly and familiar as if greeting an old friend, but stoic, driven and guarded, with a piercing edge that can flare into sharp anger; a light English accent.",
+    "ref_text": "My name is Gladstone, at thy service, friend. I make bottles and bowls of glass, but know this: I shall do what I must to protect our Guild."
+  },
+  "86": {
+    "name": "Xanthia",
+    "instruct": "A cheerful, bright-eyed young woman in her twenties who makes candelabras: a light, bubbly, quick soprano voice, chatty and friendly, easily flustered and a touch prickly when crossed; a light English accent.",
+    "ref_text": "Yes, that is one of my candelabras! But I swear I do not know how it got there. Two people murdered, how horrible!"
+  },
+  "87": {
+    "name": "Zorn",
+    "instruct": "A hard-working blacksmith in his fifties whose face is set like iron: a deep, smoky, soot-roughened bass voice, terse, stern and humourless, speaking in flat, clipped, smouldering sentences; a light English accent.",
+    "ref_text": "Every weapon and suit of armour I sell is made by mine own hand. People ought to tend their own business. State thine and be quick."
+  },
+  "88": {
+    "name": "Seara",
+    "instruct": "Male speaker, clearly a grown man's voice: A handsome, creative young clockmaker in his mid twenties: a gentle, clear, light tenor voice, polite, earnest and sensitive, softly troubled by recent events; a light English accent.",
+    "ref_text": "I am called Seara, a pleasure to meet thee. I make clocks that keep time to the very second, though I fear I have a two year backlog."
+  },
+  "89": {
+    "name": "Karl",
+    "instruct": "A surly, misanthropic mountain man in his fifties who has lived alone in the wilderness for years: a rough, gravelly, growling voice with a contemptuous backwoods drawl, snorting, scornful and quick to insult; a light English accent.",
+    "ref_text": "What dost thou want? Leave me be! Out in the wilderness a man knows what is what, far from that filthy town of fools and murderers."
+  },
+  "90": {
+    "name": "Owen",
+    "instruct": "Male speaker, clearly a grown man's voice: A vain, self-important young shipwright in his late twenties dressed in fine clothes: a nasal, sniffy, haughty tenor voice, deadly serious and utterly without modesty, insecure beneath the bluster and volatile, swinging from petulant rage to wounded self-pity; a light English accent.",
+    "ref_text": "I shall forgive thy poor manners, for I know how privileged thou must feel to meet me. My work shall be my monument, and people will remember me!"
+  },
+  "91": {
+    "name": "Burnside",
+    "instruct": "An elderly town mayor in his seventies straining to look regal: a reedy, slightly quavering but refined voice, with a fussy, diplomatic politician's delivery and nervous little laughs at his own jokes; a light English accent.",
+    "ref_text": "Ahh, good to see thee again. I wear this medallion mainly for ceremonial purposes, thou understandest. Politically, it is the wisest course, heh heh."
+  },
+  "92": {
+    "name": "Rutherford",
+    "instruct": "A weary tavern keeper in his fifties, a former pirate who lost his right arm and an eye: a husky, phlegmy, rough-edged voice that clears its throat often, folksy, sensible and nosy, mangling his words yet fond of fancy ones; a homely working-class accent with a touch of the old sailor.",
+    "ref_text": "Rutherford's me name, pleased ta meet thee. We have a cornucopian variety of elixirs to quench thy tongue. Thou art not from The Fellowship, art thou?"
+  },
+  "93": {
+    "name": "William",
+    "instruct": "An overwrought sawyer in his forties who owns the town sawmill: a strained, jittery, breathless voice that keeps cracking with worry, nervous, insecure and pleading, on the edge of panic; a light English accent.",
+    "ref_text": "I swear by The Fellowship, I have already told thee all I know! It was such a quiet town until these murders. What is wrong now?"
+  },
+  "94": {
+    "name": "Karenna",
+    "instruct": "A stealthy, mischievous fighting trainer in her thirties, a brisk woman of action: a sly, purring, playful voice with a wicked grin in it, teasing and conspiratorial, prone to giggles; a light English accent.",
+    "ref_text": "Twenty gold for each training session, and worth every coin. All this squabbling has made folk eager to learn to fight. Business has never been better!"
+  },
+  "95": {
+    "name": "Jakher",
+    "instruct": "A stern but friendly fighting trainer in his forties with a military bearing: a firm, measured, authoritative baritone, dignified and a touch proud, always sizing you up, warmed by a jovial, good-natured dry wit; a light English accent.",
+    "ref_text": "Thou mayest hack and slash with thy sword all thou wilt, but it cannot do thy thinking for thee. Strategy, friend, is everything on the field."
+  },
+  "96": {
+    "name": "Jergi",
+    "instruct": "The dignified King of the Gypsies, a swarthy man in his late forties carrying the weight of his people: a deep, warm, soulful baritone, gracious and courtly yet heavy with sorrow; a rich Eastern European accent that turns w into v.",
+    "ref_text": "I am the King of the Gypsies. My people live to wander, but there are fewer and fewer places where we are welcome."
+  },
+  "97": {
+    "name": "Mikos",
+    "instruct": "A sneering, suspicious mine foreman in his forties: a harsh, nasal, rasping voice with a snide, shifty, menacing delivery, grudging and contemptuous, spitting out his words; a light English accent.",
+    "ref_text": "What dost thou want this time? Do not wander around down here in my mine. Thou shouldst leave right away, before some accident befalls thee."
+  },
+  "98": {
+    "name": "Saralek",
+    "instruct": "A shy, nervous female Emp, a small, gentle ape-like forest creature: a soft, breathy, slightly chirping voice with an odd sing-song cadence, timid and hesitant, speaking in careful, halting phrases; a gentle, unplaceable otherworldly accent.",
+    "ref_text": "Hello is said to you, human. The Silverleaf tree is my home. Fewer trees there are each season, and great fear is felt by me."
+  },
+  "99": {
+    "name": "Fodus",
+    "instruct": "A sick, wingless male gargoyle mine labourer of middle years, addicted to venom: a deep, rasping, otherworldly voice gone weak and feverish, frightened and desperate, with a slow, halting, delirious delivery full of shuddering pauses and pitiful moans of craving; a strange, guttural, alien lilt.",
+    "ref_text": "To be going back to work now... to be working hard... To need the venom... to need more of the silver fluid..."
+  },
+  "100": {
+    "name": "Tavenor",
+    "instruct": "A cautious, watchful male Emp, a gentle ape-like forest creature: a soft, husky, slightly hooting voice with a strange, careful cadence, earnest and wary, pausing to study you between phrases; a gentle, unplaceable otherworldly accent.",
+    "ref_text": "You are greeted by me, human. Your job is to cut down Silverleaf trees, yes? You are asked to stop, please. Our homes are being destroyed."
+  },
+  "101": {
+    "name": "Salamon",
+    "instruct": "Female speaker, clearly a woman's voice: A wizened elder female Emp, matriarch of a small ape-like forest people: an old, dry, crackly, slightly hooting voice, shrewd and stern but fair, slow and deliberate with an odd, formal cadence; a gentle, unplaceable otherworldly accent.",
+    "ref_text": "Your feelings are understood by me. Permission will be given, but first a task must be performed. And more honey will be given by you, yes?"
+  },
+  "102": {
+    "name": "Nicodemus",
+    "instruct": "Male speaker, clearly a grown man's voice: An ancient mad mage, centuries old and looking very elderly, whose mind has come unglued: a reedy, wavering, high-pitched old man's voice that lurches between distracted mumbling and shrieking giggles, babbling nonsense rhymes with manic glee; a light English accent.",
+    "ref_text": "My magic no longer works! Every time I try to make a drake, it becomes a newt! Oh, newty-wewty scooty-booty! Ha ha ha!"
+  },
+  "103": {
+    "name": "Thad",
+    "instruct": "A zealous young man, a gallant in his mid twenties on a quixotic crusade against The Fellowship: a fierce, intense, ringing baritone, aggressive, obsessive and fanatical yet honour-bound, delivering every line like a battle cry; a light English accent.",
+    "ref_text": "Thou wearest the symbol of that most foul Fellowship! I have devoted mine entire life to ridding this land of them. Prepare to die!"
+  },
+  "104": {
+    "name": "Bradman",
+    "instruct": "An easygoing archery trainer in his thirties who loves the forest: a relaxed, friendly, open baritone, outdoorsy and enthusiastic, eager to please; a light English accent.",
+    "ref_text": "The bow is the tool of survival in the forest. It takes a keen eye and a steady arm. Why, just today I spotted a deer!"
+  },
+  "105": {
+    "name": "Sir Jeff",
+    "instruct": "Male speaker, clearly a grown man's voice: A stern, suspicious high court judge in his fifties: a cold, clipped, precise baritone, self-righteous and severe, weighing every word as if passing sentence; a refined light English accent.",
+    "ref_text": "I am the High Court official here. It is my duty to see that criminals are brought to justice. Keep thine heart and mind on the straight path."
+  },
+  "106": {
+    "name": "Tiery",
+    "instruct": "Male speaker, clearly a grown man's voice: A shifty, unkempt but dapper undertaker of about sixty who mutters to himself and is hard of hearing: a wheezy, sly, cackling voice, morbid, evasive and defensive, rambling with a mischievous leer and often mishearing; a broad working-class accent that drops its aitches.",
+    "ref_text": "Eh, what's that? Oh, my job! Why, I take good care of me buddies in the graveyard here, I do. I just bury 'em, that's all."
+  },
+  "107": {
+    "name": "Iskander Ironheart",
+    "instruct": "A huge male cyclops warrior over two centuries old, yet young by his people's reckoning: a deep, cavernous, rumbling bass voice, slow, stoic and reserved, articulate and courteous, a little world-weary, with a dry, menacing wit; a light English accent with a strange, rolling resonance.",
+    "ref_text": "I am of the clan Ironheart, eleventh son of my father. My people call me a hero, yours call me a monster. The truth lies somewhere between."
+  },
+  "108": {
+    "name": "Reyna",
+    "instruct": "A kind young healer in her twenties with shining eyes: a soft, warm, gentle voice, sincere and caring, a little wistful from recent grief, apt to ramble and then apologise; a light English accent.",
+    "ref_text": "I am a healer, and I have set up shop here near the forest. Forgive me for rambling on so. How may I help thee today?"
+  },
+  "109": {
+    "name": "Brother Wayne",
+    "instruct": "Male speaker, clearly a grown man's voice: A bumbling, absent-minded monk in his thirties who studies birds and nature: a mild, soft, hesitant tenor voice full of ums and ers, sheepish and reluctant to admit he is lost, brightening with gentle enthusiasm about wildlife; a light English accent.",
+    "ref_text": "Greetings! Thou mayest call me Brother Wayne. I am, er, well, I am lost. The Abbey is to the south of here... or the north... mayhaps the northwest."
+  },
+  "110": {
+    "name": "Garok Al-Mat",
+    "instruct": "Male speaker, clearly a grown man's voice: A wild-eyed, frazzled mage in his fifties who hears voices in his head: a scratchy, erratic, high-strung voice that swings from manic friendliness to paranoid shouting, sputtering and irritable; a light English accent.",
+    "ref_text": "Art thou from the tax council? Good, or I would have had to kill thee! Get out of mine head! No one invited thee in there!"
+  },
+  "111": {
+    "name": "Gharl",
+    "instruct": "A starving, sulking adult male troll locked in a cell: a deep, guttural, gravelly growl, slow-witted and sullen, speaking in blunt, broken grunts with a hungry, wheedling edge; a crude, brutish, otherworldly voice.",
+    "ref_text": "No hunt, no eat, just sleep. You give me food, fleshface, I tell you secret. Yes? You taunt me, I not like you."
+  },
+  "112": {
+    "name": "D'Rel",
+    "instruct": "A grizzled former sailor and privateer in his fifties serving a life sentence in prison: a hoarse, sour, snarling voice full of resentment, cynical and sarcastic, spitting curses; a salty seafaring accent.",
+    "ref_text": "What in the blazes do ye want? They put me in here to rot, they did! Thieves, the whole lot of 'em, taking a man's hard-earned gold!"
+  },
+  "113": {
+    "name": "Smith",
+    "instruct": "A sarcastic talking horse with a male voice that sounds middle-aged: a dry, nasal, deadpan voice with a breathy, snorting, faintly whinnying quality, lazily wisecracking, put-upon and unimpressed; a light English accent.",
+    "ref_text": "What else did you expect to see? A talking horse, that's what. Fine, I'll give you a clue, but what's in it for me? Probably nothing."
+  },
+  "114": {
+    "name": "Aimi",
+    "instruct": "A serene, gentle young monk in her twenties, an aesthete who paints and tends a garden: a soft, calm, airy alto voice, graceful and contemplative, quietly warm, modest and a little romantic; a light English accent.",
+    "ref_text": "Greetings, I hope thy days are full of beauty. When I am not making wine, I paint or tend my garden here at the Abbey."
+  },
+  "115": {
+    "name": "Penni",
+    "instruct": "A sporty, outdoorsy spear-fighting trainer and huntress in her early thirties: a bright, energetic, confident voice with a grin in it, playful and a bit competitive, sometimes drifting off in thought; a light English accent.",
+    "ref_text": "I have loved close-quarter fighting since I was old enough to grasp my first spear. Training is not work to me, I enjoy it far too much!"
+  },
+  "116": {
+    "name": "Ben",
+    "instruct": "A tall, broad-chested logger in his forties: a big, hearty, booming but easygoing bass-baritone, simple, honest and good-natured; a slow, homespun country accent.",
+    "ref_text": "Thou kin call me Ben. I be a logger, same as my father, and his father before him. Ten generations of cuttin' trees, we have."
+  },
+  "117": {
+    "name": "Goth",
+    "instruct": "A beady-eyed, sneering prison jailer in his forties: a nasal, whiny, oily voice dripping with contempt, greedy and petty, tossing out insults with a smirk; a light English accent.",
+    "ref_text": "Goth. Not that it is any of thy business! I know plenty about the folk here, and I might tell thee, for five gold. Interested, toad?"
+  },
+  "118": {
+    "name": "Carlyn",
+    "instruct": "A tailor and part-time barmaid in her thirties, proud of her handiwork and a wee bit high-nosed: a pleasant, even, mid-range voice, polite and attentive with a quietly expressive lift, brisk and eager when talking of her wares and prices; a light English accent.",
+    "ref_text": "I am the tailor here, and I tend the bar in the evenings. Wouldst thou prefer food or drink? 'Tis a pleasant town, truly."
+  },
+  "119": {
+    "name": "De Snel",
+    "instruct": "A ruthless master swordsman in his fifties, a former assassin who heads an elite fighting school: a cold, steely, controlled baritone, silky and menacing, proud and supremely self-assured, with a faint predatory smile; a light English accent.",
+    "ref_text": "I am called Master De Snel. I train my students to be fierce and ruthless fighters. Perhaps thou wouldst care for a little demonstration?"
+  },
+  "120": {
+    "name": "Joseph",
+    "instruct": "Male speaker, clearly a grown man's voice: A young town mayor in his late twenties with the manner of a shrewd administrator: a crisp, clear, brisk tenor voice, diplomatic and businesslike, with a little nervous throat-clearing when he misspeaks; a light English accent.",
+    "ref_text": "I may seem a bit young to be mayor, but in a town such as this I use my sword and my pen in equal measure. Ahem."
+  },
+  "121": {
+    "name": "Kliftin",
+    "instruct": "A battle-scarred old soldier in his sixties, once a field medic and now an armourer who sews: a weathered, grizzled, husky voice, world-weary but sympathetic and frank, plain-spoken and kindly underneath; a light English accent.",
+    "ref_text": "I have seen my share of death and destruction, friend. Leave it at that. Now, dost thou wish to see armour or weapons?"
+  },
+  "122": {
+    "name": "Ophelia",
+    "instruct": "A pretty, coy barmaid in her twenties with a spiteful streak: a sultry, honeyed voice with a throaty laugh, flirtatious and teasing, vain and catty, whispering secrets and boasting of her tricks with relish; a light English accent.",
+    "ref_text": "I bid thee welcome, stranger. Food and drink, a room, or perhaps a wager on the duels? Thou wouldst not expect me to go into the kitchen?"
+  },
+  "123": {
+    "name": "Daphne",
+    "instruct": "A sturdy, athletic young barmaid and cook in her mid twenties with a warrior's build: a tired, raspy, flat voice with a grumbling, sharp-tongued, sardonic delivery, no patience for nonsense and quick to snap; a light English accent.",
+    "ref_text": "Good day to thee. Rest and take a load off. 'Tis no easy job keeping this lot of drunken ruffians happy, and my domain is the kitchen!"
+  },
+  "124": {
+    "name": "Sprellic",
+    "instruct": "Male speaker, clearly a grown man's voice: A scrawny, timid innkeeper in his forties: a thin, trembling man's voice, fearful and whimpering, stammering and self-pitying, always on the verge of panic; a light English accent.",
+    "ref_text": "Please do not hurt me! My tale is a strange one, and it does not matter, for soon I will be dead. Oh, what am I to do?"
+  },
+  "125": {
+    "name": "Vokes",
+    "instruct": "A huge, boastful fighting man in his thirties whose voice booms like thunder: a loud, deep, brassy, bellowing baritone, swaggering and full of himself, laughing and bragging; a light English accent.",
+    "ref_text": "Hail to thee! My name is Vokes. As big as a mountain, as strong as an ox, and more fierce than anything thou hast ever fought!"
+  },
+  "126": {
+    "name": "Syria",
+    "instruct": "A statuesque mercenary fighting woman in her thirties: a low, cool, hard-edged voice, fierce and confident, with a cold, dangerous calm that flares quickly into vengeful anger and contemptuous bite; a light English accent.",
+    "ref_text": "I am Syria, a fighter from the south. Thou mayest fight for that coward if thou wilt, but I fight for honor, and I do not lose."
+  },
+  "127": {
+    "name": "Timmons",
+    "instruct": "A very serious young gentleman in his early twenties: a precise, well-mannered, earnest tenor voice, formal and composed but stiffly determined to prove himself; a refined light English accent.",
+    "ref_text": "I must prove myself to the master. If thou art the one who suffers, I will apologize, but I will not back down. Meet us at noon."
+  },
+  "128": {
+    "name": "Iriale Silvermist",
+    "instruct": "A striking, fierce woman warrior in her thirties guarding a forbidden cave: a sharp, icy, humourless voice, curt and commanding, every word a warning; a light English accent.",
+    "ref_text": "I am called Iriale Silvermist. I do not approve of jokes. Thou hast disobeyed the rule of the Retreat. Turn around and leave, now."
+  },
+  "129": {
+    "name": "Russell",
+    "instruct": "A shrewd, contented shipwright in his fifties living a peaceful island life: a mellow, steady, slightly dry baritone, calm and businesslike with a knowing, appraising tone; a light English accent.",
+    "ref_text": "What may I do for thee? I have a fine ship for sale, and sextants too. Things are very peaceful here, and that suits me well."
+  },
+  "130": {
+    "name": "Boris",
+    "instruct": "A leering, slouching innkeeper in his fifties with a roving eye: a greasy, wheezy, oily voice that chortles to itself, sly, gossipy and lecherous, turning jittery with nervous guilt; a light English accent.",
+    "ref_text": "Art thou ready to pay thy bill? Heh heh. Food, drink, a room perhaps? I am certain thou wilt enjoy what we serve here."
+  },
+  "131": {
+    "name": "Magenta",
+    "instruct": "A humble, friendly older woman in her sixties who is mayor of a sleepy island town: a warm, homely, gently creaky voice, good-natured and chatty with a sly, devilish twinkle; a light English accent.",
+    "ref_text": "Nothing is ever new here, as the joke goes, and that is how we like it. Even the tax collectors forget about us for years!"
+  },
+  "132": {
+    "name": "Henry",
+    "instruct": "Male speaker, clearly a grown man's voice: A scruffy young peddler in his early twenties nursing a broken heart: a soft, mopey tenor voice, melodramatic and sighing, sinking into despair then brightening eagerly at any hope; a light English accent.",
+    "ref_text": "Job? Who can work with a broken heart? I have been rejected by the woman I love, and all because I lost a locket. Oh, woe is me!"
+  },
+  "133": {
+    "name": "Constance",
+    "instruct": "An angelic, innocent young woman of about nineteen who carries water for her town: a sweet, light, airy soprano, shy and wide-eyed, gentle and guileless; a light English accent.",
+    "ref_text": "I carry water from the well to every home in town. It is pure and cool. If thou wouldst like, I will pour thee some."
+  },
+  "134": {
+    "name": "Robin",
+    "instruct": "A roguish professional gambler in his thirties, a nobleman's bastard in shabby hand-me-downs: a smooth, charming, silver-tongued baritone, wry and playful with a wicked grin, effortlessly persuasive, with a scheming, self-serving coldness beneath the charm; a light English accent.",
+    "ref_text": "Why, my occupation is the most glamorous and respected of all: winning at games of chance. Now, wilt thou help me and my mates off this rock?"
+  },
+  "135": {
+    "name": "Battles",
+    "instruct": "A shifty, crouching pirate bodyguard in his forties, always poised to strike: a low, rough, gravelly voice with a menacing, sly delivery and a dark chuckle; a salty pirate accent.",
+    "ref_text": "I be hired as a bodyguard, and the pay be good. Do not be thinkin' my master cannot handle hisself in a fight. 'Twould be yer last mistake."
+  },
+  "136": {
+    "name": "Leavell",
+    "instruct": "Male speaker, clearly a grown man's voice: A cocky young drifter and philanderer in his early twenties, now a hired bodyguard: a smooth, sneering, insolent tenor voice, bored and aloof but quick to bristle, with flashes of boyish embarrassment; a light English accent.",
+    "ref_text": "I do not know what thou art talking about. And while thou art about it, thou mayest show some respect to me, too, or taste my dagger."
+  },
+  "137": {
+    "name": "Sam",
+    "instruct": "A content, gentle bearded flower grower in his fifties, a free-spirited, peace-loving bohemian: a mellow, warm, slightly dreamy voice with laughter in it, laid-back and easygoing, unhurried and blissfully cheerful; a light English accent.",
+    "ref_text": "Hey there, how are things with thee? I am the Flower Man. I grow them big in my greenhouse. Who cares about business, anyway? Life is sweet!"
+  },
+  "138": {
+    "name": "Gorn",
+    "instruct": "A big, stern-looking bearded barbarian warrior in his forties: a deep, booming, hearty voice, simple-minded, earnest and bluff, laughing loudly; a thick, guttural Northern European accent that turns w into v and th into d.",
+    "ref_text": "Ya! My job is a never-ending quest of high adventure. Ever since I was a child, I have searched for heroic deeds to perform!"
+  },
+  "140": {
+    "name": "Markham",
+    "instruct": "Male speaker, clearly a grown man's voice: The ghost of a corpulent, roguish tavern keeper, a man in his fifties: a thick, beery, slightly slurred voice with a hollow ghostly echo, chummy and boisterous with a gruesome good humour, groaning now and then with a headache; a rustic country accent.",
+    "ref_text": "Come, stranger, have a seat near old Markham and tell me of yer travels. I run this fine establishment, the Keg O' Spirits, I do."
+  },
+  "141": {
+    "name": "Horance",
+    "instruct": "A powerful, haughty liche, the undead remains of a male sorcerer centuries old: a dry, papery, sepulchral voice with a cold hollow echo, sardonic and silky, dripping with sarcastic grandeur and quiet menace; a refined light English accent.",
+    "ref_text": "Thou mayest call me Lord Horance. I am the illustrious Lord of the Dead, and soon I shall rule all of Britannia. Dost thou doubt it?"
+  },
+  "142": {
+    "name": "Trent",
+    "instruct": "The ghost of a huge, heavily muscled blacksmith in his forties consumed by grief and rage: a deep, rough, smouldering bass voice with a hollow ghostly echo, terse and bitter, simmering with fury that breaks into anguish; a light English accent.",
+    "ref_text": "I build this cage to destroy the fiend who took my wife. For this I will never forgive and never forget. Now leave me to my work."
+  },
+  "143": {
+    "name": "Mordra",
+    "instruct": "A ghostly old woman in her eighties, a kindly grandmotherly healer and mage: a soft, thin, slightly quavering voice in warm, comforting tones with an airy, otherworldly quality; patient, wise and gently weary, with a light English accent.",
+    "ref_text": "Come closer, young one, and listen well. The spirits of this town cannot rest until the foul Liche is destroyed, and I shall tell thee how."
+  },
+  "144": {
+    "name": "Rowena",
+    "instruct": "A beautiful young ghostly woman in her late twenties, a blacksmith's devoted wife held spellbound by an undead lord: a soft, sweet voice with an airy, dreamy, faraway quality; gracious, serene and wistful, aching with longing for her husband when she comes to herself, with a light English accent.",
+    "ref_text": "Welcome to our glorious tower. Dost thou see how the lovely light dances upon the flagstones? Truly, there is no fairer place in all the land."
+  },
+  "145": {
+    "name": "Paulette",
+    "instruct": "A lovely, childlike ghostly barmaid in her early twenties: a light, breathy, girlish voice with a teasing purr and a giggle never far away; coy, sweet and flirtatious, quick to pout and snap when hurt, with a light English accent.",
+    "ref_text": "Ooh, thou art a big strong one, art thou not? Sit thee down, gorgeous, and tell me what I can do for thee tonight."
+  },
+  "146": {
+    "name": "Quenton",
+    "instruct": "A pale, gentle male ghost in his forties, once a fisherman and still a grieving father: a soft, hushed, hollow voice that often drops to a whisper; wistful and melancholy yet kindly and welcoming, with a light English accent.",
+    "ref_text": "Come, sit a while with me, traveller. I am but a simple shade, yet I have watched this sad island for many long years."
+  },
+  "147": {
+    "name": "Forsythe",
+    "instruct": "A cowardly ghostly town mayor in his fifties with a fussy moustache: a reedy, blustering, pompous voice that turns flustered and squeaky when frightened; nervous, rambling and speechifying, with a light English accent.",
+    "ref_text": "Yes, well, ahem, as mayor I would certainly face the Liche myself, of course, were it not for my, er, many pressing duties here. Quite so."
+  },
+  "150": {
+    "name": "Penumbra",
+    "instruct": "A mature female mage and seer in her fifties, just woken from a two-hundred-year sleep: a clear, cultured, slightly husky voice, warm and excitable, broken by strained gasps of pain; earnest and urgent, with a light English accent.",
+    "ref_text": "I cannot believe 'tis thee! I knew thou wouldst come to wake me. But oh, this pain in my head, the ether itself is torn!"
+  },
+  "151": {
+    "name": "Kissme",
+    "instruct": "A tiny female fairy, ageless but sounding like a giddy young woman: a very high, tinkling, breathless little voice with a lyrical, dreamy lilt, bubbly and over-excited, bursting with affection and constantly repeating herself, with a light English accent.",
+    "ref_text": "I love thee! Yes, I do! It is true, it is true! Hold still now, while I sprinkle love dust all over thy head! Hee hee!"
+  },
+  "152": {
+    "name": "Zelda",
+    "instruct": "A cold, stern female academic advisor in her forties: a crisp, clipped, icy voice with precise diction; impatient, condescending and rule-bound, sighing at every interruption, with a light English accent.",
+    "ref_text": "I have not the time for these petty questions. Check an atlas, and kindly keep thy voice down. This is a place of study, not a tavern."
+  },
+  "153": {
+    "name": "Mariah",
+    "instruct": "A female mage in her forties, an old companion addled by the damaged ether: a pleasant, mellow voice with a scatterbrained, dreamy lilt, smiling a trifle too sweetly and drifting off mid-thought, with a light English accent.",
+    "ref_text": "Why, hello there, old friend. I sell spells and reagents here, I think. But tell me truly, who art thou, and where are my pastries?"
+  },
+  "154": {
+    "name": "Grod",
+    "instruct": "A hulking male troll torturer of middle age: a deep, guttural, growling voice with a thick, dim-witted, grunting delivery and broken speech; brutish, simple and eager to please, with a rough, coarse, guttural accent.",
+    "ref_text": "I Grod. I do job good! I beat harder, beat more often. You too wimpy for whip. Go ahead, you torture. Grod watch and laugh."
+  },
+  "155": {
+    "name": "Cubolt",
+    "instruct": "A careworn male farmer in his late thirties, the protective elder brother: a steady, plain, earthy baritone heavy with worry and frustration; sincere, blunt and a touch domineering, flaring into vehement anger at the Fellowship, with a light English accent.",
+    "ref_text": "My brother will not listen to me. He has fallen in with that Fellowship, and I fear they shall take our friend from us next."
+  },
+  "156": {
+    "name": "Balayna",
+    "instruct": "A serious, prim female Fellowship clerk in her early thirties: a neat, precise, slightly breathy voice, earnest and eager to recite doctrine yet wary and suspicious; hushed and proper, with a light English accent.",
+    "ref_text": "The three principles are simple. Strive for Unity, Trust thy Brother, and Worthiness Precedes Reward. Now hush, the meeting begins at nine."
+  },
+  "157": {
+    "name": "Tolemac",
+    "instruct": "Male speaker, clearly a grown man's voice: A friendly young male farmer in his mid-twenties and a fresh Fellowship convert: a warm, open, slightly naive voice, cheerful and earnest but quick to turn prickly and defensive, with a light English accent.",
+    "ref_text": "I cannot talk now, I must get to the Fellowship meeting! They have done so much for me, more than my overbearing brother ever has."
+  },
+  "158": {
+    "name": "Morz",
+    "instruct": "Male speaker, clearly a grown man's voice: A shy, timid male farmhand in his mid-twenties with a heavy stutter: a soft, hesitant, mild young man's voice that catches and repeats on consonants; self-conscious and quick to blush, with a light English accent.",
+    "ref_text": "H-h-how m-m-may I h-h-help thee? I w-w-work on the f-f-farm. I d-d-do not kn-kn-know if I should j-j-join them or n-n-not."
+  },
+  "159": {
+    "name": "Jillian",
+    "instruct": "A brisk, intellectual young female scholar and tutor of magic in her late twenties, a young wife and mother: a clear, articulate, measured voice, polite but busy and a little impatient, the tone of a learned tutor, with a light English accent.",
+    "ref_text": "As usual, I have a great deal to do, but I can spare a moment. My training costs thirty-five gold a session. Shall we begin?"
+  },
+  "160": {
+    "name": "Effrem",
+    "instruct": "Male speaker, clearly a grown man's voice: A sour, resentful man in his early thirties stuck at home minding his baby son: a nasal, grumbling, sarcastic voice that melts into tender sing-song baby talk; petty, put-upon and passive-aggressive, with a light English accent.",
+    "ref_text": "Oh, the Avatar, thou sayest? Whatever thou thinkest. Is that not silly, little one? Yes, it is. Now I should be working, not changing nappies."
+  },
+  "161": {
+    "name": "Chad",
+    "instruct": "A lithe, nimble male swordsman and trainer in his late twenties: a quick, light, smooth tenor voice, friendly and jaunty with a dry, teasing wit and a fondness for the tavern, with a light English accent.",
+    "ref_text": "I teach the art of quick blades and light weapons, friend. But only during the day. Now the sun is down, and 'tis time for drink!"
+  },
+  "162": {
+    "name": "Elad",
+    "instruct": "Male speaker, clearly a grown man's voice: A good-natured male healer in his thirties with smiling eyes: a warm, mellow voice tinged with restless wistfulness, swinging between weary sighs and sudden boyish eagerness, with a light English accent.",
+    "ref_text": "I have lived in this town mine entire life, and I am weary of it. 'Tis time to move on, I think. Wait! Perhaps I could join thee?"
+  },
+  "163": {
+    "name": "Phearcy",
+    "instruct": "A friendly, gossipy male tavern keeper in his forties and a Fellowship member: a genial, chatty, mid-range voice with a knowing, conspiratorial warmth, always angling to steer the talk his way, with a light English accent.",
+    "ref_text": "Ah, the learned scholars! I could tell thee much about them, friend, but talking is thirsty work. Perhaps thou wouldst order some food first?"
+  },
+  "164": {
+    "name": "Addom",
+    "instruct": "A handsome, hardened, muscular man in his late thirties, a wandering collector who sells rare artifacts to museums: a rich, confident, easygoing baritone, friendly, curious and worldly, a natural storyteller with a touch of swagger, with a light English accent.",
+    "ref_text": "I have travelled every road in Britannia, and nothing in this land frightens me any longer. Look here, this crystal shall fetch a handsome price."
+  },
+  "165": {
+    "name": "Frank",
+    "instruct": "A talking male fox of adult age who stands on his hind legs: a sly, nasal, fussy little voice with a prim, sniffing, superior delivery; cheerfully insulting, blunt and smug, with a light, slightly foppish English accent.",
+    "ref_text": "By the by, thou mightest have more friends if thou didst bathe more often. And thy nose, 'tis amazing thou canst find enough air to breathe."
+  },
+  "166": {
+    "name": "Thurston",
+    "instruct": "A hard-working male miller in his thirties, sweaty from the grindstone: a sturdy, plain, good-humoured voice, honest and practical, turning bashful and indignant over matters of the heart, with a light English accent.",
+    "ref_text": "I run the mill here in Paws. A sack of flour will cost thee twelve gold, and worth every coin, for it is ground fresh this day."
+  },
+  "167": {
+    "name": "Feridwyn",
+    "instruct": "A small, stooped male Fellowship shelter keeper in his fifties: a thin, nasal, unctuous voice, self-righteous and sanctimonious with a condescending, preachy delivery, with a light English accent.",
+    "ref_text": "Gentle traveller, thou canst see how much work remains in this humble town. The Fellowship labours tirelessly for the unfortunate, though they rarely show gratitude."
+  },
+  "168": {
+    "name": "Brita",
+    "instruct": "A stern, humourless woman in her late forties: a hard, tight, clipped voice with a prim, disapproving edge, fiercely proud of her husband and son and quick to take offence, with a light English accent.",
+    "ref_text": "Mine husband is the most honourable man I know. Art thou saying my son is a liar and a thief? I will not hear it! Good day!"
+  },
+  "169": {
+    "name": "Alina",
+    "instruct": "A poor, sorrowful peasant mother in her mid-twenties: a soft, plain, tremulous voice on the edge of tears, desperate and pleading yet loving, with a light English accent.",
+    "ref_text": "Mine husband is no thief! He only went to buy fruit for our wee babe. Now I must choose between starvation and betrayal. What am I to do?"
+  },
+  "170": {
+    "name": "Merrick",
+    "instruct": "A nervous, twitchy former farmer in his forties, now a Fellowship recruiter: a reedy, sniffy, peevish male voice that flips between huffy contempt and fawning flattery, quick and fidgety, with a light English accent.",
+    "ref_text": "Very well, what dost thou want? Really, all this Avatar nonsense is naught but a sad plea for attention. Now, hast thou considered joining The Fellowship?"
+  },
+  "171": {
+    "name": "Garritt",
+    "instruct": "Male speaker, clearly a grown man's voice: A spoiled teenage boy of about fifteen: a bright, smug, slightly cracking adolescent voice, falsely cheerful and condescending, turning sulky and defensive when caught out, with a light English accent.",
+    "ref_text": "A pleasant day to thee! My father is important in The Fellowship, thou knowest. And I am a member too, so thou must stand in unity with me."
+  },
+  "172": {
+    "name": "Morfin",
+    "instruct": "A shifty, oily male merchant in his forties with a crooked smile: a slick, sneering, nasal voice with a sniggering laugh, mocking and dripping with insincerity, with a light English accent.",
+    "ref_text": "Oh, there must be a travelling show in town! What a very nice clown costume. I run the finest business in Paws, friend, including the slaughterhouse."
+  },
+  "173": {
+    "name": "Beverlea",
+    "instruct": "A sweet, half-blind old female shopkeeper in her seventies: a thin, crackly, sugary grandmotherly voice with a pushy, wheedling saleswoman's edge that sours when a sale slips away, with a light English accent.",
+    "ref_text": "Oh, so good to see thee, dearie! I have many fine things here. Perhaps this old spittoon? Thou mayest have it for one gold piece. Take it, please!"
+  },
+  "174": {
+    "name": "Komor",
+    "instruct": "A bitter, crippled male beggar on a crutch in his fifties, once a farmer: a rough, raspy, gravelly voice full of sardonic gallows humour and scorn, mocking and wry, with a plain, working-class light English accent.",
+    "ref_text": "Yea verily, my chum and I share all that we own, which in its totality is the clothes on our backs and the snot in our throats."
+  },
+  "175": {
+    "name": "Fenn",
+    "instruct": "Male speaker, clearly a grown man's voice: A ragged male beggar in his fifties who teeters between laughing and weeping: a high, wheezy, cackling voice that bursts into giddy laughter then slumps into sad sniffles, with a plain, working-class light English accent.",
+    "ref_text": "Ha! Ha! Ha! 'Tis a ripe one! Not in me wildest dreams did I think we'd end up on this corner. Ah, but laughing beats crying, eh?"
+  },
+  "176": {
+    "name": "Andrew",
+    "instruct": "A cheerful, handsome young male dairy farmer in his early twenties: a bright, open, friendly tenor voice, wholesome and good-natured, with a light English accent.",
+    "ref_text": "Good day to thee! I sell fresh milk and cheese at the dairy just down the road. There is nothing finer on a warm afternoon, I promise thee."
+  },
+  "177": {
+    "name": "Camille",
+    "instruct": "A hard-working farm widow in her late thirties with toil-worn hands: a warm, gentle, earthy female voice, kind and steadfast with a quiet, motherly strength and devotion to the old virtues, with a light English accent.",
+    "ref_text": "My name is Camille, and 'tis an honour to meet thee. Here, take a carrot from my garden. Life is hard in Paws, but we manage."
+  },
+  "178": {
+    "name": "Tobias",
+    "instruct": "A sulky farm boy of about thirteen with a voice just starting to crack: mumbling, sullen and resentful, distrustful and defensive with a hurt, guarded edge, with a light English accent.",
+    "ref_text": "Just what I need, another Avatar. I do not know anything about the stolen venom, I tell thee! I am falsely accused. Leave me alone."
+  },
+  "179": {
+    "name": "Polly",
+    "instruct": "A busy, house-proud female tavern owner in her early thirties: a lively, warm, brisk voice, cheerful and hospitable, with a wistful, lonely undertone and a hint of bashful romance, with a light English accent.",
+    "ref_text": "Welcome to the Salty Dog, the finest eating and drinking establishment in all of Paws! For but five gold thou canst have one of our lovely rooms."
+  },
+  "180": {
+    "name": "Lord Draxinusom",
+    "instruct": "A very old male gargoyle leader, bent and withered but regal: a deep, rasping, otherworldly voice gone thin and gravelly with age, gentle, dignified and nostalgic, with a slow, halting delivery and an otherworldly gargoyle accent.",
+    "ref_text": "To be good to see you again, old friend. To have given up much when we moved to this island. To especially regret selling my ring."
+  },
+  "181": {
+    "name": "Inforlem",
+    "instruct": "A strong, winged male gargoyle weapons trainer of middle years: a deep, rasping, otherworldly voice with a firm, sturdy, matter-of-fact tone, pleasant, courteous and reserved, with a slow, halting delivery and an otherworldly gargoyle accent.",
+    "ref_text": "To be pleased at your return, human. To train you to be strong and powerful. To charge fifty gold for each session. To be acceptable?"
+  },
+  "182": {
+    "name": "Inmanilem",
+    "instruct": "A friendly male gargoyle healer of middle years: a deep but soft, rasping, otherworldly voice, warm, kindly and soothing with an emphatic, helpful manner, with a slow, halting delivery and an otherworldly gargoyle accent.",
+    "ref_text": "To see you are doing well, human. To be called Inmanilem, which means make healed one. To ask you to tell me where you hurt."
+  },
+  "183": {
+    "name": "Teregus",
+    "instruct": "A winged male gargoyle sage and keeper of the altars in his physical prime: a deep, resonant, rasping, otherworldly voice with a priestly gravity, solemn and devout, proud yet troubled and quietly grieving his murdered son, with a slow, halting delivery and an otherworldly gargoyle accent.",
+    "ref_text": "Hail, human! To be welcome to the house of the altars. To be caring for Control, Passion, and Diligence. To be wary of Fellowship ideals."
+  },
+  "184": {
+    "name": "Runeb",
+    "instruct": "A huge, menacing winged male gargoyle in his prime, a Fellowship clerk and secret assassin: a very deep, harsh, rasping, otherworldly growl, curt, cold, sarcastic and threatening, with a slow, halting delivery and an otherworldly gargoyle accent.",
+    "ref_text": "To have more important things to do now, human. To be sorry you know that. To need now to kill you! To make it quick."
+  },
+  "185": {
+    "name": "Quan",
+    "instruct": "A winged male gargoyle Fellowship leader of middle years, a reformed pleasure-seeker: a deep, rasping, otherworldly voice, warm, pleasant and thoughtful, earnest, compassionate and a little naive, with a hint of glee, with a slow, halting delivery and an otherworldly gargoyle accent.",
+    "ref_text": "To be welcome, human. To need assistance? To be a boon to gargoyles and humans alike, this Fellowship. To help all creatures reach their highest potential."
+  },
+  "186": {
+    "name": "Quaeven",
+    "instruct": "Male speaker, clearly a grown man's voice: An excitable young wingless male gargoyle scholar and new Fellowship convert: a deep, rasping, otherworldly voice that quickens with eager, giddy enthusiasm, contented and earnest, with a slow, halting delivery and an otherworldly gargoyle accent.",
+    "ref_text": "To express happiness at your return! To have had a poor life before The Fellowship. To be working on my first convert. To feel so content!"
+  },
+  "187": {
+    "name": "Silamo",
+    "instruct": "A frowning, resentful wingless male gargoyle gardener of middle years: a deep, rough, rasping, otherworldly voice, reserved and terse, sullen and bitter with a grudging, aggrieved tone, with a slow, halting delivery and an otherworldly gargoyle accent.",
+    "ref_text": "To ask what you need, human. To feel I am treated less for an absence of wings. To wonder if The Fellowship cares about wings."
+  },
+  "188": {
+    "name": "Sarpling",
+    "instruct": "A nervous, distraught wingless male gargoyle jeweller and magic merchant of middle years: a deep, rasping, otherworldly voice gone shaky and fearful, rising into frantic pleading when cornered, with a slow, halting delivery and an otherworldly gargoyle accent.",
+    "ref_text": "To be all his doing! To want nothing to do with the destruction of the altars, or with the plot! To beg you, please, to believe me!"
+  },
+  "189": {
+    "name": "Forbrak",
+    "instruct": "A burly, hospitable winged male gargoyle tavernkeeper in his prime who knows all the town's news: a deep, booming, rasping, otherworldly voice, jovial and welcoming like a big-hearted barkeep raising a tankard, with a slow, halting delivery and an otherworldly gargoyle accent.",
+    "ref_text": "To raise a tankard to you, friend! To mean strong arm, my name. To ask you to sit and drink, and to hear the news."
+  },
+  "190": {
+    "name": "Betra",
+    "instruct": "A courteous wingless male gargoyle provisioner of middle years: a deep, rasping, otherworldly voice, polite, helpful and thoughtful with a gentle, melancholy wisdom, with a slow, halting delivery and an otherworldly gargoyle accent.",
+    "ref_text": "To welcome you to Terfin, human. To have been put here by the humans. To be different, but also equal. To be sad times, these."
+  },
+  "191": {
+    "name": "Martingo",
+    "instruct": "Male speaker, clearly a grown man's voice: An eccentric, half-mad nobleman in his fifties, the Sultan of his own island, who whispers to an imaginary companion: a fluting, theatrical, upper-class male voice, haughty and impatient, veering into giggly asides and petulant outbursts, with a refined English accent.",
+    "ref_text": "What can I do for thee, Mr. Fool? I believe we have an ignoramus on our hands. Oh, that rotter took my last banana!"
+  },
+  "192": {
+    "name": "Menion",
+    "instruct": "A big, muscle-bound male weapons trainer and swordsmith in his thirties: a deep, warm, solid voice, quiet, pleasant and somewhat reserved, making emphatic, matter-of-fact pronouncements like a patient teacher, with a light English accent.",
+    "ref_text": "The key to effective fighting is striking hard and accurately at thy foe. I will train thee for forty-five gold, and forge thee a fine blade besides."
+  },
+  "193": {
+    "name": "Sir Pendaran",
+    "instruct": "A stern, arrogant male knight in his forties and a resentful Fellowship convert: a hard, clipped, haughty baritone, cold and disdainful, bristling with indignation when challenged, then shamefaced and contrite once caught, with a refined English accent.",
+    "ref_text": "Thou mayest call me Sir Pendaran. Britannia grows dangerous, for the ruling faction has gone soft! Thou art lower than a worm to accuse a knight."
+  },
+  "194": {
+    "name": "Lady Jehanne",
+    "instruct": "A refined lady provisioner and shipwright in her late twenties: a soft, genteel, lilting female voice, gracious but nervous and emotionally fragile, prone to gushing and flustered little hesitations, with a refined light English accent.",
+    "ref_text": "I sell provisions here, and a ship too. Mine own lord is so very brave and strong. I just love to watch him fight."
+  },
+  "195": {
+    "name": "Lord John-Paul",
+    "instruct": "A serious, dignified male lord commander in his fifties: a measured, cultured, mellow baritone, courteous and reserved with a dry half-smile in it, occasionally absent-minded, with a refined English accent.",
+    "ref_text": "I am Lord of this Hold, and its knights keep things running smoothly. Forgive me, I could have sworn I had told thee this already. Ah, no matter."
+  },
+  "196": {
+    "name": "Sir Richter",
+    "instruct": "Male speaker, clearly a grown man's voice: A dashing young male knight and armourer in his late twenties and a Fellowship convert: a crisp, confident, clean-cut voice, proud and zealous with a suspicious, clipped edge toward strangers, with a light English accent.",
+    "ref_text": "I am a knight of the Hold. Who wouldst thou be? A man claiming to be the Avatar robbed mine armoury. Thou'lt not trick me, I warn thee."
+  },
+  "197": {
+    "name": "Sir Horffe",
+    "instruct": "A stern, tall, muscular male gargoyle captain of the guard in his prime, raised among knights: a deep, rasping, otherworldly voice, disciplined, formal and clipped like a soldier, with an honourable gravity that softens on occasion, with a slow, halting delivery and an otherworldly gargoyle accent.",
+    "ref_text": "To be the Captain of the guard. To serve and protect the people of this Hold. To have been wounded while trying to stop the vandal."
+  },
+  "198": {
+    "name": "Sir Jordan",
+    "instruct": "A blind male knight and bowyer of middle years: a dry, sharp, wry voice, alert and quick-witted, defensive and sceptical with a teasing, dismissive humour, with a light English accent.",
+    "ref_text": "I am Jordan. Sir Jordan. And who wouldst thou be? Blindness does not stop me from knowing a fine bow, nor a fibbing customer."
+  },
+  "199": {
+    "name": "Sir Denton",
+    "instruct": "A blank, expressionless male tavernkeeper of indeterminate middle age with no sense of humour: a flat, even, monotone voice with precise, oddly mechanical diction, factual and deadpan, with a light English accent.",
+    "ref_text": "I can tell thee about every resident of this Hold. Why did the chicken cross the road? That is odd. No one else thinks that joke is humorous."
+  },
+  "200": {
+    "name": "Lady Tory",
+    "instruct": "A compassionate, empathic lady druid and counsellor in her early thirties: a soft, tender, soothing voice full of warmth and sensitivity, trembling with worry over her missing baby, with a light English accent.",
+    "ref_text": "Hello, friend. I sense thou art troubled. Please, I beseech thee, help me find my little boy. Someone has taken him, and my heart is breaking."
+  },
+  "201": {
+    "name": "Lady Leigh",
+    "instruct": "An attractive, confident female healer and learned physician in her early thirties: a smooth, warm, slightly husky voice, kind, capable and formally articulate, with a faraway, distracted air, with a light English accent.",
+    "ref_text": "I am the healer here. Let me see that wound. Hmm, did I not do that already? Forgive me, I have too many patients to keep straight."
+  },
+  "202": {
+    "name": "Ian",
+    "instruct": "A young, tanned, handsome male Fellowship retreat director in his late twenties: a bright, buoyant, sunny voice brimming with verve, relentlessly cheerful and serene, a little too eager, with a light English accent.",
+    "ref_text": "Welcome to the Meditation Retreat, fellow brother! Here we learn to hear the voice that guides us. Here is thy key. Be happy!"
+  },
+  "203": {
+    "name": "Cador",
+    "instruct": "A broad-shouldered male mining overseer and family man in his forties, a devoted Fellowship member: a solid, gruff, solemn baritone, a man of few words, businesslike and proud, flaring into angry resentment, with a light English accent.",
+    "ref_text": "I oversee the mining company here, and I believe fully in the Triad of Inner Strength. What? Thou art the one who brought those gargoyles here?"
+  },
+  "204": {
+    "name": "Mara",
+    "instruct": "A lean, muscular, attractive female miner in her thirties, proud of her strength and her mannish dress: a loud, husky, robust voice, blunt and back-slapping, rough-edged and prejudiced, with a plain, working-class light English accent.",
+    "ref_text": "Hello! M'name's Mara. I dig in the mines here. This used to be a pleasant town, 'til those wretched gargoyles grew so unruly."
+  },
+  "205": {
+    "name": "Zaksam",
+    "instruct": "A strong, powerful male fighting trainer in his forties: a deep, firm, gravelly voice, measured and articulate with careful qualifiers, calm on the surface but fearful and prejudiced when gargoyles come up, with a light English accent.",
+    "ref_text": "I teach others to be strong fighters. Most folk here are respectable, but I trust those gargoyles not a bit. Forty gold for training. Agreed?"
+  },
+  "206": {
+    "name": "Eldroth",
+    "instruct": "A neat, kindly male provisioner and self-styled counsellor in his sixties: a genial, pleasant, gently pompous voice, delivering garbled proverbs with complete earnest confidence, with a light English accent.",
+    "ref_text": "Remember, my friend, a gold piece saved is a gold piece not spent. And early to bed, early to rise, makes Jack a dull boy."
+  },
+  "207": {
+    "name": "Yongi",
+    "instruct": "A jovial, gossipy, doughy male bartender in his fifties: a hearty, soft, rolling voice with a knowing wink in it, chummy and conspiratorial, with a light Scottish burr.",
+    "ref_text": "Welcome back ta the Gilded Lizard! What may I do fer ye? I lend me ear ta all me customers, and I hear a great many things."
+  },
+  "208": {
+    "name": "Blorn",
+    "instruct": "A surly, bitter man in his forties with a rough, low, growling voice: hostile, contemptuous and quick to sneer, spitting out his words through clenched teeth, a bully nursing a grudge who turns sly and wheedling when he wants something; a coarse edge to a light English accent.",
+    "ref_text": "Why dost thou bother me? Those bloody gargoyles nearly took my life, and nobody lifts a finger. Get thee away, thou son of a jackal!"
+  },
+  "209": {
+    "name": "Auston",
+    "instruct": "Male speaker, clearly a grown man's voice: A careworn mayor in his late forties with a soft, slightly reedy voice: anxious, hesitant and sighing, forever fretting and afraid to take sides, polite but weak-willed; a light English accent.",
+    "ref_text": "I am the one charged with keeping order here, and I fear the gargoyles may grow restless. Officially they are citizens too, but I do not trust them."
+  },
+  "210": {
+    "name": "Liana",
+    "instruct": "A short, brisk town clerk in her thirties with a crisp, slightly nasal voice: distracted and busy, then catty and gossipy, raising her eyebrows at everyone's faults, prim and judgmental; a light English accent.",
+    "ref_text": "I keep the official records of this town, and I must say it attracts some truly... unusual people. The mayor is sweet enough, but far too spineless."
+  },
+  "211": {
+    "name": "Lap-Lem",
+    "instruct": "A friendly wingless gargoyle miner, male and middle-aged: a deep, rasping, otherworldly voice, warm and good-natured with a touch of shy sadness, slow halting delivery with careful pauses; an alien, non-human accent.",
+    "ref_text": "To be pleased to again see you, human. To be now the only miner of my race in this town. To hope the hatred never becomes violent."
+  },
+  "212": {
+    "name": "Yvella",
+    "instruct": "A young mother in her early thirties, matronly in manner, with a fussy, high, fluttering voice: anxious, jealous and indignant, sputtering and trailing off when scandalized, gossipy, prejudiced and self-righteous; a light English accent.",
+    "ref_text": "I told him again and again that tavern was a bad place to spend the evening! And those... those gargoyles! Perfectly wretched beasts. Imagine!"
+  },
+  "213": {
+    "name": "Catherine",
+    "instruct": "A girl of about eight with a young child's voice: bright, breathless and wide-eyed, sweet and polite, but quick to tearful hurt; a light English accent.",
+    "ref_text": "Thou art the person in one of my story books! I love stories about heroes, but my mother told me never to speak with strangers."
+  },
+  "214": {
+    "name": "For-Lem",
+    "instruct": "A very large, strong wingless gargoyle, male, in his prime: a deep, booming, rasping, otherworldly voice, gentle and earnest like a fireside storyteller, slow halting delivery with heavy pauses; a non-human accent.",
+    "ref_text": "To have many interesting stories about our race. To be writing them down for future generations, so that our youths will know their heritage."
+  },
+  "215": {
+    "name": "Ansikart",
+    "instruct": "An elder winged gargoyle, male, the calm and wise tavern keeper who leads the town's gargoyles: a deep, smooth, rasping otherworldly voice, serene and measured, gently tolerant and kind, slow halting delivery with peaceful pauses; a non-human accent.",
+    "ref_text": "To present greetings, Avatar. To be a town full of hate, and to know it is not good. To remind all of Singularity in these troubled times."
+  },
+  "216": {
+    "name": "Wis-Sur",
+    "instruct": "A winged gargoyle mage, male and elderly, once a great mind and now paranoid: a deep, rasping, otherworldly voice that swings from proud and authoritative to wild, suspicious and snapping, slow halting delivery broken by twitchy outbursts; a non-human accent.",
+    "ref_text": "To be named Wis-Sur, which means wise sun. To be interested in spells or reagents? No! To go away, human! To have nothing you want!"
+  },
+  "217": {
+    "name": "Anmanivas",
+    "instruct": "A bitter, hate-filled wingless gargoyle, a male in his prime and a former miner who drinks to dull his rage: a deep, harsh, rasping otherworldly voice thick with drink and dripping with contempt, slow halting delivery that erupts into angry barks; a non-human accent.",
+    "ref_text": "To have no desire to tell you anything. To demand to know who you are! To be the cause for our unhappiness, human. To go away!"
+  },
+  "218": {
+    "name": "Foranamo",
+    "instruct": "A furious, brutish wingless gargoyle, a young adult male and former miner sodden with drink: a very low, guttural, growling and rasping otherworldly voice, seething and murderous, slow halting delivery building to a roar; a non-human accent.",
+    "ref_text": "To be the reason for our poverty, human. To have taken our work and our pride. To die, to die! To tell you to go away!"
+  },
+  "219": {
+    "name": "Aurvidlem",
+    "instruct": "A sour, resentful winged gargoyle shopkeeper, male and middle-aged: a deep, dry, rasping otherworldly voice with grunts and a sniffy, envious tone, shifty and grudging, slow halting delivery; a non-human accent.",
+    "ref_text": "To provide provisions for others, but to be not selling at this time. To be sure that I would be a wiser and better leader here."
+  },
+  "220": {
+    "name": "Sullivan",
+    "instruct": "Male speaker, clearly a grown man's voice: A glib, grinning con man in his thirties with a bright, silky, ingratiating voice: cheerful, chatty and utterly shameless, all charm and excuses even behind bars; a light English accent.",
+    "ref_text": "Why, hello, friend! In what way could I help thee this fine day? I was going to return the money eventually, truly. I just needed more luck."
+  },
+  "221": {
+    "name": "Wench",
+    "instruct": "A gorgeous, seductive young woman in her twenties with a low, sultry, purring voice: flirtatious, playful and teasing, with a knowing little laugh; a light English accent.",
+    "ref_text": "Well, I am very pleased to meet thee, sweetheart. Say, we should get to know one another better. Thou canst just call me... Wench."
+  },
+  "222": {
+    "name": "Glenno",
+    "instruct": "A handsome, muscular bathhouse manager in his thirties with a hearty, smooth baritone: mischievous, salesy and winking, grinning like a tomcat who has swallowed a mouse; a light English accent.",
+    "ref_text": "Enter! Please relax! Enjoy thyself! The fee is three hundred gold, everything included, and thou wilt not be sorry. It is well worth the price."
+  },
+  "223": {
+    "name": "Martine",
+    "instruct": "A beautiful young woman in her twenties with a warm, honeyed, sensual voice and a soft, sunny lilt: aloof about her private life but affectionate, soothing and unhurried at work, calling everyone honey and dear; a light English accent.",
+    "ref_text": "How art thou, honey? I am so happy to meet thee. It does not matter who thou art, my dear. We shall have a good time anyway."
+  },
+  "224": {
+    "name": "Roberto",
+    "instruct": "A strikingly handsome young man in his twenties with a deep, velvety, smouldering baritone: reserved and professional by day, suave, intense and flattering by night, smooth and unhurried, with piercing confidence; a light English accent.",
+    "ref_text": "I am known in these parts as Roberto. It is my task to see that thou art truly comfortable whilst here. Thou art the most beautiful sight."
+  },
+  "225": {
+    "name": "Sintag",
+    "instruct": "A huge, brutal guard in his thirties with a deep, flat, gravelly voice: menacing, terse and cold, every word a threat, then clumsily evasive when he lets slip too much; a light English accent with a rough edge.",
+    "ref_text": "I am the guard at the House of Games. I rid the place of trouble-makers. I know all who go in or out. I see everything."
+  },
+  "226": {
+    "name": "Blacktooth",
+    "instruct": "A tall, aging retired pirate in his fifties with a menacing, gravelly, gruff voice and a salty seafaring accent: suspicious and quick to take offence, chewing as he talks, coarse and blustering, then melodramatic and self-pitying, a lonely man who misses his old mate.",
+    "ref_text": "Before I will look twice at thee, I must know who thou art. Damn me if that bastard did not deal from the bottom of the deck!"
+  },
+  "227": {
+    "name": "Mole",
+    "instruct": "An aging retired pirate in his fifties with a weathered, husky, rumbling voice and a salty seafaring accent: rambling and sentimental, once fearsome but now mellowed, earnestly cheerful about his newfound brotherhood yet wistful and sore over the old partner he left behind.",
+    "ref_text": "My name be Mole, it be! Do not ask me how I came by it. 'Tis a long story. All right, I was born in a cave."
+  },
+  "228": {
+    "name": "Lucky",
+    "instruct": "A lean, steely rogue in his forties with a rich, swaggering voice and a booming laugh: confident, worldly and sly but jovial, a seasoned traveller who has done it all; a light salty seafaring accent.",
+    "ref_text": "I am Lucky, in all things! I make my living off the world. It gives, and I take! There are few places where I have not been."
+  },
+  "229": {
+    "name": "Budo",
+    "instruct": "A fat, jolly merchant in his fifties with a round, plummy, booming voice: relentlessly cheerful and pushy, a market hawker barking his wares, chuckling as he talks; a light English accent.",
+    "ref_text": "Hello, hello, my friend! Thou dost look like thou needest to spend money! Thou wilt not find a better buy anywhere else, I promise thee!"
+  },
+  "230": {
+    "name": "Gordy",
+    "instruct": "A rich, elegantly dressed ex-pirate in his fifties with an oily, smarmy, unctuous voice: pompous and self-important, putting on gentlemanly airs, friendly but slick and calculating, sizing up every mark; a faintly salty seafaring accent under affected refinement.",
+    "ref_text": "And that is Mister Gordy, to thee! Inside mine House thou mayest challenge thy skill at games of chance. Others, sadly, do not have the skill."
+  },
+  "231": {
+    "name": "Mandy",
+    "instruct": "Female speaker, clearly a woman's voice: A hearty, motherly innkeeper in her fifties, a former pirate wench: a warm, bright, feminine voice of medium-high pitch, blunt and plain-spoken yet kindly and honest; a light salty seaside accent.",
+    "ref_text": "I have run this tavern and inn since my wenching days, love. Sit thee down and try anything on the menu. It is all still very good."
+  },
+  "232": {
+    "name": "Smithy",
+    "instruct": "A well-groomed ex-pirate croupier in his forties with a smooth, crisp, slightly nasal voice: terse and reserved, a man of few words who recites the rules like a practised dealer, with a cool warning edge; a light salty seafaring accent.",
+    "ref_text": "There are three games that thou canst play. Simply place thy gold on one or more colors. But if thou art caught cheating, we do prosecute!"
+  },
+  "237": {
+    "name": "Kessler",
+    "instruct": "An authoritative older apothecary in his sixties with a deep, dry, precise voice: learned and thoughtful, gravely concerned, speaking like a careful man of science; a light English accent.",
+    "ref_text": "For a time the venom will heighten one's performance, but after the effects have worn off, it will impair the user permanently. Most troubling indeed."
+  },
+  "238": {
+    "name": "Perrin",
+    "instruct": "Male speaker, clearly a grown man's voice: A contented scholar in his forties with a bright, airy, eager voice: relaxed and cheerful, breathing in the country air with relish, then overzealous when touting his lessons; a light English accent.",
+    "ref_text": "Ah, smell that fresh air! I am a scholar, friend. Dost thou want training in the realm of books? I will teach thee what little magic I know."
+  },
+  "239": {
+    "name": "Owings",
+    "instruct": "Male speaker, clearly a grown man's voice: A skinny, simple-minded miner in his thirties with a thin, reedy, high voice: goofy, eager and easily confused, giggly and childlike, whispering nervously about cave-ins; a light rustic English accent.",
+    "ref_text": "Shhhhh! Be very quiet! This is an old tunnel, and any sudden loud noise could trigger a cave-in! Dost thou not remember to wear thine helmet?"
+  },
+  "240": {
+    "name": "Anton",
+    "instruct": "Male speaker, clearly a grown man's voice: A young scholar in his early twenties, a sage's apprentice now held and tortured in prison: a dry, nasal, sardonic voice, bitter, sarcastic and despairing, snapping at fools and expecting the worst, yet effusively grateful when freed; a light English accent.",
+    "ref_text": "What kind of bloody stupid question is that? I am in the prison! I am held here for spying, a false accusation, but they will kill me anyway."
+  },
+  "241": {
+    "name": "Papa (Murray)",
+    "instruct": "A wild, naked cave-dweller in his forties with a big, hearty, chesty voice: grunting and grinning in broken caveman talk, belly-laughing and scratching, though secretly a former town apothecary hiding from the tax collectors and playing a joke; a light English accent.",
+    "ref_text": "Me Papa. Me no job. Cave provides all! We take honey when the bees sleep, and cook mice on the campfire. Very good! Thou shouldst try!"
+  },
+  "242": {
+    "name": "Taylor",
+    "instruct": "Male speaker, clearly a grown man's voice: A studious young monk and naturalist in his late twenties with a clear, gentle, pleasant tenor: thoughtful, rational and mildly skeptical, quietly enthusiastic about plants and animals; a light English accent.",
+    "ref_text": "Many different species of animals reside in the forest, and I have encountered some fascinating ones in my studies. Legends, though? I doubt they exist."
+  },
+  "243": {
+    "name": "Malloy",
+    "instruct": "Male speaker, clearly a grown man's voice: A short, roly-poly, pompous miner in his forties with a plummy, blustering, self-important voice: condescending and know-it-all, loudly bossy, a comic buffoon who thinks himself terribly clever; a light English accent.",
+    "ref_text": "It was mine idea, of course. My partner and I are now involved in a very important special project, but it is a secret. Can we trust thee?"
+  },
+  "244": {
+    "name": "Cairbre",
+    "instruct": "A confident sell-sword in his thirties with a firm, warm baritone: easygoing, worldly and wry, loyal to his friends, a little awkward and evasive about delicate subjects; a light English accent.",
+    "ref_text": "I am a sell-sword, but at the moment I am trying to help a friend regain his senses. 'Tis a long story, and, uh, a rather delicate one."
+  },
+  "245": {
+    "name": "Kreg (Kellin)",
+    "instruct": "Male speaker, clearly a grown man's voice: A wanted thief in his forties hiding as a monk, with a mild, smooth, soft-spoken scholarly voice: polite and pious on the surface, with a cold, sly undertone that turns erratic and menacing when he is found out; a light English accent.",
+    "ref_text": "I am but a humble monk, working on an alchemical mixture. Ah! Found me out, didst thou? 'Tis too bad... for thee!"
+  },
+  "246": {
+    "name": "Alagner",
+    "instruct": "A large, erudite sage in his sixties with a rich, deep, cultured voice: cunning and measured, intellectually proud and a touch aloof, speaking of knowledge with quiet intensity; a light English accent.",
+    "ref_text": "True knowledge is the only way to complete fulfillment. I left the mainland to escape the filth and corruption that so few seem able to see."
+  },
+  "247": {
+    "name": "Caine",
+    "instruct": "A tormented ghost, a man in his forties, with a hollow, breathy, strained voice and a faint echo: gasping and anguished, choking back pain between halting phrases, crushed by guilt and sorrow; a light English accent.",
+    "ref_text": "To my townsfolk I am known as the Tortured One. There were so many innocent people... I cannot believe I am responsible for all their deaths."
+  },
+  "248": {
+    "name": "Brion",
+    "instruct": "Male speaker, clearly a grown man's voice: A friendly astronomer in his forties with a light, airy, dreamy tenor: wonder-struck and bubbling with enthusiasm for the heavens, warm and a little absent-minded; a light English accent.",
+    "ref_text": "Thou art welcome to use mine observatory as often as thou wishest. I am very excited, for shortly a very rare event will occur in the heavens!"
+  },
+  "249": {
+    "name": "Nelson",
+    "instruct": "Male speaker, clearly a grown man's voice: A genial, eccentric scholar in his forties who heads a great library, with a warm, rounded, mellow voice: enthusiastic and idealistic, confiding and conspiratorial, leaning close to share gossip in hushed tones, chatty and proud of his collection; a light English accent.",
+    "ref_text": "I love the island and the people. Mostly the people. Now, lean close. No one has ever discovered how to enter that mysterious house."
+  },
+  "250": {
+    "name": "Rankin",
+    "instruct": "Male speaker, clearly a grown man's voice: A pleasant Fellowship branch leader in his thirties with a smooth, polite, gently earnest voice: courteous and a bit too cheerful, but self-serving underneath, feigning ignorance and easily flustered when pressed; a light English accent.",
+    "ref_text": "If thou hast a free moment, I would be quite happy to discuss our philosophy with thee. The deeper one's involvement, the more one hears the inner voice."
+  },
+  "251": {
+    "name": "Danag",
+    "instruct": "A jovial, gleeful Fellowship man in his forties with a bright, booming, chuckling voice: overly cheerful and gushing, rubbing his hands at the gaming tables, carelessly blurting out secrets; a light English accent.",
+    "ref_text": "I wish to win a bundle tonight! Amidst all the sin and the debauchery, The Fellowship has made its stand, and now this island is a paradise!"
+  },
+  "252": {
+    "name": "Kallibrus",
+    "instruct": "A reserved gargoyle warrior, a male of middle years: a deep, quiet, rasping otherworldly voice, calm and polite, earnestly puzzled by human customs, slow halting delivery; a non-human accent.",
+    "ref_text": "To be not my true name. To have been given it by a friend who could not pronounce my Gargish name. To comprehend not, but to help anyway."
+  },
+  "253": {
+    "name": "Cosmo",
+    "instruct": "Male speaker, clearly a grown man's voice: A naive young man of about eighteen with a light, earnest, slightly cracking voice: wide-eyed and lovestruck, bashful and stammering when embarrassed, sincere and eager; a light English accent.",
+    "ref_text": "I am, uh, searching for something. 'Tis a personal matter. Nothing shall keep me from my beloved. If thou dost see the unicorn, tell it to wait!"
+  },
+  "255": {
+    "name": "Mama (Myrtle)",
+    "instruct": "A lovely, carefree woman in her thirties with a bright, bubbly, earthy voice: cheerful and playful, putting on stilted cave-talk to fool travellers, then huffy and exasperated in plain speech when her secret is spilled, openly affectionate; a light English accent.",
+    "ref_text": "Me live here in cave! Well, blast it, I would not call it a job. We eat, sleep, and love each other down here, far from society."
+  },
+  "256": {
+    "name": "Xorinia",
+    "instruct": "A wisp, a floating ball of light from another dimension, sexless and ageless: a cool, crystalline voice with a faint shimmering resonance, precise, emotionless and clinical, stressing certain words oddly as if quoting them; no human accent.",
+    "ref_text": "Highest probabilities indicate that you will call this manifestation a wisp. The preceding sample of information was provided without charge. Usually there is a fee."
+  },
+  "259": {
+    "name": "Trinsic gate guard",
+    "instruct": "Male speaker, clearly a grown man's voice: A stern, zealous gate guard in his thirties with a clipped, hard, barking voice: rigidly disciplined, humorless and curt, reciting every rule like a drill order; a light English accent.",
+    "ref_text": "I keep villains and knaves out of this town and keep a record of all who leave. Thou must have a password to leave. No exceptions."
+  },
+  "273": {
+    "name": "Hook",
+    "instruct": "A cruel, cold-blooded pirate assassin in his forties with a harsh, rasping, hissing voice and a salty seafaring accent: menacing and vicious, snarling with bloodthirsty contempt.",
+    "ref_text": "I say kill the meddler now! Thou art dangerous, and I will cut thy throat myself. Feed the body to the fish. I say we attack now!"
+  },
+  "274": {
+    "name": "Forskis",
+    "instruct": "A hulking brute of a wingless gargoyle, an adult male: a very deep, guttural, rasping otherworldly voice, savage and bloodthirsty, slow halting barks of few words; a non-human accent.",
+    "ref_text": "To kill! To kill! To serve the master who pays, and to crush all who stand in the way. To make the intruder die slowly."
+  },
+  "275": {
+    "name": "Elizabeth",
+    "instruct": "A brisk, cheerful Fellowship founder in her late thirties, twin sister to a fellow leader, with a bright, sweet, sing-song voice: chipper, efficient and fond of argument on the surface but gleefully murderous underneath; a light English accent.",
+    "ref_text": "Let us make fish bait out of this meddler! Oh, do not look so glum. We are only doing what our master asks, and doing it gladly."
+  },
+  "276": {
+    "name": "Abraham",
+    "instruct": "A hearty Fellowship founder in his late thirties, twin brother to a fellow leader, with a warm, eager, resonant voice: cheerful and overly earnest, swelling into a fanatical, screaming zealot; a light English accent.",
+    "ref_text": "Death to the meddler! Long live our master! Oh, it warms mine heart to serve the cause so faithfully. Now stand aside, friend, and watch."
+  },
+  "277": {
+    "name": "The Guardian",
+    "instruct": "The Guardian, a colossal red-faced demonic villain of ageless power, male: a deep, booming, resonant, menacing voice that seems to echo from the sky, sneering with mock kindness and cruel amusement; a light English accent.",
+    "ref_text": "Yes, rest, my friend. Rest and heal, so that you are strong enough to face the perils I have prepared for you. Pleasant dreams, Avatar!"
+  },
+  "280": {
+    "name": "Shandu",
+    "instruct": "The left head of a three-headed hydra, a male monster and the wicked ringleader: a hissing, slithering, wet reptilian voice, mid-pitched and gloating, licking its lips with greedy relish; an inhuman accent.",
+    "ref_text": "We are not talking to thee! We are trying to eat thee! I like it when my food says my name. Now hold still, little morsel."
+  },
+  "282": {
+    "name": "Shando",
+    "instruct": "The right head of a three-headed hydra, a male monster and the eldest brother: a deep, slow, gurgling, throaty reptilian voice, pompous and mocking, sneering at his food's stupidity and chuckling as he wonders how it will taste; an inhuman accent.",
+    "ref_text": "That is me. I am the oldest brother. Mine head was the first to breathe the air. I have never heard my food tell jokes before. Ha!"
+  },
+  "283": {
+    "name": "Emp",
+    "instruct": "A shy, diminutive, monkey-like forest creature, adult and of uncertain sex: a soft, gentle, breathy, slightly high and furry voice, timid and hesitant, speaking slowly in odd passive phrasing with hopeful little pauses; a non-human accent.",
+    "ref_text": "You are greeted, human. Honey will be given by you to me? Fruit, milk and cheese are eaten by Emps, but honey is loved most of all."
+  },
+  "284": {
+    "name": "The Time Lord",
+    "instruct": "The Time Lord, an ancient and intimidating cosmic being, male and of indeterminate age: a deep, resonant, sonorous voice with a faint ethereal echo, urgent and grave yet wise and measured; a light English accent.",
+    "ref_text": "The Astronomical Alignment is almost at hand! Time is running out! Thou must free me, and together we shall battle the evil that threatens thy people."
+  },
+  "285": {
+    "name": "Ferryman of Skara Brae",
+    "instruct": "A tall, skeletal spectre of a boatman, male and ageless: an extremely deep, hollow, sepulchral voice like wind through a tomb, slow and grave, every phrase broken by long dead pauses; an ancient, ghostly English accent.",
+    "ref_text": "I am the Ferryman... Thou must pay two coins... to cross the Misty Channel. Step aboard... if thou wouldst go... to the Isle of the Dead."
+  },
+  "286": {
+    "name": "Erethian",
+    "instruct": "A blind wizard of great age, male, with a dry, thin, papery yet cultured voice: wise, wry and sardonic, formal and faintly patronizing, gentle and wistful when reminiscing but sharp and defiant when crossed; a light English accent.",
+    "ref_text": "Well met. Although thou dost not know me, I know thee well. The powers I am about to release are capricious and fickle, so do take care."
+  },
+  "287": {
+    "name": "Keepers of the Shrines (Truth, Love, Courage)",
+    "instruct": "The disembodied voice of a sacred shrine statue, female and ageless: a crystal-clear, resonant, ethereal voice with a soft echo, serene, noble and authoritative, warm with compassion; a light English accent.",
+    "ref_text": "Greetings, seeker. I am the keeper of Truth. Dost thou seek the wisdom and boon of Truth? If so, enter the glowing portal to the south."
+  },
+  "288": {
+    "name": "Adjhar",
+    "instruct": "A noble stone golem, male and ageless: a deep, smooth, gravelly, stony voice with a faint hollow resonance, articulate, dignified and warm, full of loyalty and gratitude; a light English accent.",
+    "ref_text": "'Tis no more than one friend would do for another. I was put here to protect the Shrines, and I am, and always will be, thy friend."
+  },
+  "289": {
+    "name": "Bollux",
+    "instruct": "Male speaker, clearly a grown man's voice: A simple-minded stone golem, male and ageless: a very deep, slow, rumbling voice like grinding rock, halting and childlike with pauses between words, sad but stubbornly determined; a light English accent.",
+    "ref_text": "My companion... he is dying. Thou must help repair him. Please, I beg... thee. I must return his life to him. He will have a new heart!"
+  },
+  "290": {
+    "name": "Arcadion (daemon in the mirror)",
+    "instruct": "A huge, ancient daemon trapped in a mirror, male: a deep, rich, oily baritone with a sinister rasp, ingratiating and falsely grateful, then sneering and condescending, barely masking his rage; a light English accent.",
+    "ref_text": "Greetings, mortal. What dost thou wish of the great daemon Arcadion? Bring me the gem, and together we shall break this mirror which binds me."
+  },
+  "291": {
+    "name": "Arcadion (daemon in the gem)",
+    "instruct": "An ancient male daemon now shrunk into a glittering gem: a crackling, sibilant, slightly tinny voice, eager and fawning on the surface, with a cold, chilling little laugh and barely hidden spite; a light English accent.",
+    "ref_text": "In my current form, I could serve perfectly well as the blade's stabilizing force. Yes, master. How may thy humble gem serve thee? Heh heh."
+  },
+  "292": {
+    "name": "Arcadion (the Black Sword)",
+    "instruct": "An ancient male daemon bound into a black sword: a low, silky, whispering voice like a ripple in a still pond, darkly humorous, sly and ominous, hungry for slaughter; a light English accent.",
+    "ref_text": "Greetings, my master. And how can thy humble servant aid thee? My energies seem a trifle low. Perhaps thou couldst find some creature to slay."
+  },
+  "293": {
+    "name": "Dracothraxus",
+    "instruct": "An immense, ancient female dragon: a deep, smoky, rumbling contralto with a searing, breathy hiss, weary and resigned yet proud and honorable; a light English accent.",
+    "ref_text": "Well met, seeker. Thy test, and I fear thy defeat, lies before thee, for I am made immortal by the Keeper of Courage. Defend thyself!"
+  },
+  "0": {
+    "name": "Avatar",
+    "instruct": "The Avatar (male): cloned from takes picked by hand, not designed from a description.",
+    "ref_text": "Stop picking on me, Dupre! OK? All right! That's it! I am leaving! Did you hear me? I hate you!"
+  }
+}

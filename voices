@@ -1,0 +1,8 @@
+#!/bin/sh
+# Britannia Relit Voice Studio:  ./voices --help
+here="$(cd "$(dirname "$0")" && pwd)"
+if [ ! -x "$here/.venv/bin/python" ]; then
+    echo "Run ./setup.sh first." >&2
+    exit 1
+fi
+exec "$here/.venv/bin/python" -m relit_voices "$@"
